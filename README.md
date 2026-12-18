@@ -20,16 +20,25 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 
 ## 📊 GitHub at a glance
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&rank_icon=github&hide_border=true" alt="Nishant's GitHub stats" height="165">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true&theme=github_dark">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true" alt="Top languages" height="165">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <b>Most used languages</b><br><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true&theme=github_dark">
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true" alt="Top languages" height="165">
+      </picture>
+    </td>
+    <td valign="top" width="50%">
+      <b>At a glance</b><br><br>
+      <a href="https://github.com/GrowlingBear01?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGrowlingBear01&query=%24.public_repos&label=Public%20repos&color=2ea44f&labelColor=0d1117&style=for-the-badge&logo=github&logoColor=white" alt="Public repositories"></a><br><br>
+      <b>Flagship builds</b> — CropSafe Advisor · Matty Design Tool · SahayakAI<br>
+      <b>Focus</b> — Applied ML · Computer vision · Full-stack<br>
+      <b>Currently building</b> — SahayakAI<br>
+      <b>Open to</b> — AI/ML, data and software roles
+    </td>
+  </tr>
+</table>
 
 ## 🛠️ Tech I work with
 
@@ -86,15 +95,13 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 
 **More projects:** [FitWave](https://github.com/GrowlingBear01/FitWave) · [Change Detection](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) · [Emotion Detection from Text](https://github.com/GrowlingBear01/Emotion_Detection_from_Text) · [Customer Segmentation](https://github.com/GrowlingBear01/Customer-Segmentation) · [Handwritten Digit Clustering](https://github.com/GrowlingBear01/Handwritten-Digit-Clustering-DBSCAN-PCA-)
 
-## 🐍 Contributions
+## 🧭 How I build
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrowlingBear01/GrowlingBear01/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GrowlingBear01/GrowlingBear01/output/github-snake.svg">
-    <img alt="Animated snake eating my GitHub contributions" src="https://raw.githubusercontent.com/GrowlingBear01/GrowlingBear01/output/github-snake.svg" width="100%">
-  </picture>
+  <img src="assets/pipeline.svg" alt="Animated build pipeline: data preparation, model training, evaluation and ship" width="100%">
 </p>
+
+I start with the data, train and test the model, measure the result and ship it behind a usable interface. Each step gets a clear status: prototype, live demo or in progress.
 
 ## 🎓 Experience & education
 
