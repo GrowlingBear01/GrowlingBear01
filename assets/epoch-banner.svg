@@ -1,6 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-labelledby="title desc">
   <title id="title">Nishant Kumar — AI/ML and software developer</title>
-  <desc id="desc">Dark technical banner with a blueprint grid, the words TRAIN. BUILD. SHIP. and a profile readout card.</desc>
+  <desc id="desc">Dark technical banner with a blueprint grid, the words TRAIN. BUILD. SHIP., a profile readout card and a scrolling skills ticker.</desc>
+
+  <defs>
+    <clipPath id="tickClip"><rect y="344" width="1280" height="56"/></clipPath>
+  </defs>
 
   <rect width="1280" height="400" fill="#0E0E0C"/>
 
@@ -49,13 +53,23 @@
     <text x="982" y="224" font-size="14" fill="#F2EEE2">CV · DATA · WEB</text>
 
     <text x="892" y="256" font-size="11" letter-spacing="2" fill="#A9A494">STATUS</text>
-    <text x="982" y="256" font-size="14" fill="#FF5A1F">OPEN TO WORK</text>
+    <circle cx="987" cy="250" r="4.5" fill="#FF5A1F">
+      <animate attributeName="r" values="3.5;5.5;3.5" dur="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="998" y="256" font-size="14" fill="#FF5A1F">OPEN TO WORK</text>
 
     <path d="M892 276H1220" stroke="#F2EEE2" stroke-width="1" opacity=".25"/>
     <text x="892" y="294" font-size="11" letter-spacing="1" fill="#D8FF3E">MEASURE. NAME LIMITS. LABEL STATUS.</text>
   </g>
 
-  <!-- ticker -->
+  <!-- animated ticker -->
   <rect y="344" width="1280" height="56" fill="#D8FF3E"/>
-  <text x="44" y="379" font-family="Courier New, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#0E0E0C">PYTHON  //  MACHINE LEARNING  //  COMPUTER VISION  //  DATA SCIENCE  //  FULL-STACK  //  DOCKER</text>
+  <g clip-path="url(#tickClip)">
+    <g font-family="Courier New, Courier, monospace" font-size="16" font-weight="700" fill="#0E0E0C">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1400 0" dur="32s" repeatCount="indefinite"/>
+      <text x="44" y="379" textLength="1400" lengthAdjust="spacing">PYTHON  //  MACHINE LEARNING  //  COMPUTER VISION  //  DATA SCIENCE  //  FULL-STACK  //  DOCKER  //  ANDROID  //  </text>
+      <text x="1444" y="379" textLength="1400" lengthAdjust="spacing">PYTHON  //  MACHINE LEARNING  //  COMPUTER VISION  //  DATA SCIENCE  //  FULL-STACK  //  DOCKER  //  ANDROID  //  </text>
+    </g>
+  </g>
 </svg>

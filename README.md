@@ -4,6 +4,10 @@
   </a>
 </div>
 
+<p align="center">
+  <img src="assets/typing.svg" alt="$ role: AI/ML Developer, Computer Vision Engineer, Full-Stack Developer, Data Science Enthusiast, Open to Opportunities">
+</p>
+
 ## Hi, I'm Nishant 👋
 
 I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity University Madhya Pradesh, class of 2027. I turn ideas into working products — from computer vision systems for plant disease detection to full-stack web apps and voice assistants.
@@ -29,28 +33,48 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 
 ## 🛠️ Tech I work with
 
-**Languages**  
-<img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,mysql&perline=8" alt="Languages">
+<p align="center">
+  <img src="assets/tech-ticker.svg" alt="Python, PyTorch, TensorFlow, OpenCV, FastAPI, React, Node.js, MongoDB, Docker, Git, Flutter, Firebase" width="100%">
+</p>
 
-**AI / ML**  
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=8" alt="AI and ML">
-
-`Keras` · `scikit-learn` · `YOLOv11n` · `EfficientNet-B0` · `NumPy` · `Pandas` · `Matplotlib`
-
-**Backend & data**  
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django,spring,mongodb,firebase&perline=8" alt="Backend">
-
-`REST APIs` · `Server-Sent Events`
-
-**Frontend & mobile**  
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,flutter,androidstudio&perline=8" alt="Frontend and mobile">
-
-`Konva.js`
-
-**Tools**  
-<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&perline=8" alt="Tools">
-
-`Hugging Face` · `Google Earth Engine` · `Streamlit`
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <b>Languages</b><br><br>
+      <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,mysql&perline=6" alt="Languages"><br>
+      <code>Python</code> <code>Java</code> <code>JavaScript</code> <code>C</code> <code>C++</code> <code>SQL</code>
+    </td>
+    <td valign="top" width="50%">
+      <b>AI / Machine Learning</b><br><br>
+      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=6" alt="AI and ML"><br>
+      <code>Keras</code> <code>scikit-learn</code> <code>YOLOv11n</code> <code>EfficientNet-B0</code> <code>NumPy</code> <code>Pandas</code> <code>Matplotlib</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Backend &amp; data</b><br><br>
+      <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django,spring,mongodb,firebase&perline=4" alt="Backend and data"><br>
+      <code>REST APIs</code> <code>Server-Sent Events</code>
+    </td>
+    <td valign="top">
+      <b>Frontend &amp; mobile</b><br><br>
+      <img src="https://skillicons.dev/icons?i=react,vite,html,css,flutter,androidstudio&perline=6" alt="Frontend and mobile"><br>
+      <code>Konva.js</code> <code>Responsive UI</code>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <b>Tools &amp; platforms</b><br><br>
+      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&perline=5" alt="Tools and platforms"><br>
+      <code>Hugging Face</code> <code>Google Earth Engine</code> <code>Streamlit</code>
+    </td>
+    <td valign="top">
+      <b>Focus areas</b><br><br>
+      <code>Computer vision</code> <code>Applied ML</code> <code>Full-stack web</code> <code>Voice interfaces</code><br><br>
+      Data preparation → model training → evaluation → usable interface.
+    </td>
+  </tr>
+</table>
 
 ## 📌 Featured projects
 
@@ -61,6 +85,16 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 | [**SahayakAI**](https://github.com/GrowlingBear01/SahayakAI) | Voice-first Hindi + English assistant: Gemini task planning, form validation, live progress and a human approval gate. | `React` `FastAPI` `Gemini` `SSE` | 🔵 In progress |
 
 **More projects:** [FitWave](https://github.com/GrowlingBear01/FitWave) · [Change Detection](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) · [Emotion Detection from Text](https://github.com/GrowlingBear01/Emotion_Detection_from_Text) · [Customer Segmentation](https://github.com/GrowlingBear01/Customer-Segmentation) · [Handwritten Digit Clustering](https://github.com/GrowlingBear01/Handwritten-Digit-Clustering-DBSCAN-PCA-)
+
+## 🐍 Contributions
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GrowlingBear01/GrowlingBear01/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GrowlingBear01/GrowlingBear01/output/github-snake.svg">
+    <img alt="Animated snake eating my GitHub contributions" src="https://raw.githubusercontent.com/GrowlingBear01/GrowlingBear01/output/github-snake.svg" width="100%">
+  </picture>
+</p>
 
 ## 🎓 Experience & education
 
