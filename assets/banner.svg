@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" role="img" aria-labelledby="title desc">
+  <title id="title">Nishant Kumar — AI/ML and software developer</title>
+  <desc id="desc">Dark technical banner with a blueprint grid, the words TRAIN. BUILD. SHIP. and a profile readout card.</desc>
+
+  <rect width="1280" height="400" fill="#0E0E0C"/>
+
+  <g stroke="#F2EEE2" stroke-width="1" opacity=".07">
+    <path d="M0 90H1280M0 140H1280M0 190H1280M0 240H1280M0 290H1280M0 344H1280"/>
+    <path d="M64 0V344M128 0V344M192 0V344M256 0V344M320 0V344M384 0V344M448 0V344M512 0V344M576 0V344M640 0V344M704 0V344M768 0V344M832 0V344M896 0V344M960 0V344M1024 0V344M1088 0V344M1152 0V344M1216 0V344"/>
+  </g>
+
+  <!-- window bar -->
+  <rect width="1280" height="36" fill="#161613"/>
+  <path d="M0 36H1280" stroke="#F2EEE2" stroke-width="2"/>
+  <rect x="18" y="13" width="10" height="10" fill="#FF5A1F"/>
+  <rect x="36" y="13" width="10" height="10" fill="#D8FF3E"/>
+  <rect x="54" y="13" width="10" height="10" fill="#2C4BFF"/>
+  <text x="82" y="24" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#A9A494">pipeline.log</text>
+  <text x="1248" y="24" text-anchor="end" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="1.5" fill="#D8FF3E">EPOCH® / 2026</text>
+
+  <!-- name -->
+  <text x="44" y="164" font-family="Arial Black, Helvetica, sans-serif" font-size="72" font-weight="900" letter-spacing="-2.5" fill="#F2EEE2">NISHANT KUMAR</text>
+
+  <!-- TRAIN. BUILD. SHIP. -->
+  <text x="46" y="246" font-family="Arial Black, Helvetica, sans-serif" font-size="52" font-weight="900" letter-spacing="-1" fill="#F2EEE2">TRAIN.</text>
+  <text x="272" y="246" font-family="Arial Black, Helvetica, sans-serif" font-size="52" font-weight="900" letter-spacing="-1" fill="none" stroke="#D8FF3E" stroke-width="2">BUILD.</text>
+  <text x="508" y="250" font-family="Arial Black, Helvetica, sans-serif" font-size="52" font-weight="900" letter-spacing="-1" fill="#2C4BFF">SHIP.</text>
+  <text x="508" y="246" font-family="Arial Black, Helvetica, sans-serif" font-size="52" font-weight="900" letter-spacing="-1" fill="#D8FF3E">SHIP.</text>
+
+  <text x="46" y="292" font-family="Courier New, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#A9A494">APPLIED ML · COMPUTER VISION · DATA · FULL-STACK</text>
+  <path d="M44 314H820" stroke="#D8FF3E" stroke-width="3"/>
+
+  <!-- profile card -->
+  <rect x="872" y="58" width="368" height="258" fill="#1D1D18" stroke="#F2EEE2" stroke-width="3"/>
+  <text x="892" y="88" font-family="Courier New, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">FIG. 01 / PROFILE</text>
+  <path d="M892 100H1220" stroke="#F2EEE2" stroke-width="1.5" opacity=".4"/>
+
+  <g font-family="Courier New, monospace" font-weight="700">
+    <text x="892" y="128" font-size="11" letter-spacing="2" fill="#A9A494">ROLE</text>
+    <text x="982" y="128" font-size="14" fill="#F2EEE2">AI-ML + SOFTWARE DEV</text>
+
+    <text x="892" y="160" font-size="11" letter-spacing="2" fill="#A9A494">BASE</text>
+    <text x="982" y="160" font-size="14" fill="#F2EEE2">GWALIOR, INDIA</text>
+
+    <text x="892" y="192" font-size="11" letter-spacing="2" fill="#A9A494">EDU</text>
+    <text x="982" y="192" font-size="14" fill="#F2EEE2">B.TECH CSE (AIML) '27</text>
+
+    <text x="892" y="224" font-size="11" letter-spacing="2" fill="#A9A494">FOCUS</text>
+    <text x="982" y="224" font-size="14" fill="#F2EEE2">CV · DATA · WEB</text>
+
+    <text x="892" y="256" font-size="11" letter-spacing="2" fill="#A9A494">STATUS</text>
+    <text x="982" y="256" font-size="14" fill="#FF5A1F">OPEN TO OPPORTUNITIES</text>
+
+    <text x="892" y="292" font-size="12" letter-spacing="1" fill="#D8FF3E">MEASURED ACCURACY / KNOWN LIMITS / CLEAR STATUS</text>
+  </g>
+
+  <!-- ticker -->
+  <rect y="344" width="1280" height="56" fill="#D8FF3E"/>
+  <text x="44" y="379" font-family="Courier New, monospace" font-size="16" font-weight="700" letter-spacing="2" fill="#0E0E0C">PYTHON  //  MACHINE LEARNING  //  COMPUTER VISION  //  DATA SCIENCE  //  FULL-STACK  //  DOCKER</text>
+</svg>
