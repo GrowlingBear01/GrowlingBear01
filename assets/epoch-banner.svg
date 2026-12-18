@@ -51,8 +51,8 @@
     <text x="892" y="256" font-size="11" letter-spacing="2" fill="#A9A494">STATUS</text>
     <text x="982" y="256" font-size="14" fill="#FF5A1F">OPEN TO WORK</text>
 
-    <text x="892" y="288" font-size="11" letter-spacing="1" fill="#D8FF3E">MEASURE. NAME LIMITS. LABEL STATUS.</text>
     <path d="M892 276H1220" stroke="#F2EEE2" stroke-width="1" opacity=".25"/>
+    <text x="892" y="294" font-size="11" letter-spacing="1" fill="#D8FF3E">MEASURE. NAME LIMITS. LABEL STATUS.</text>
   </g>
 
   <!-- ticker -->

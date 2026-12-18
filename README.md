@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://nishant-portfolio-indol.vercel.app/">
-    <img src="assets/banner.svg?v=2" alt="Nishant Kumar — AI/ML and software developer. TRAIN. BUILD. SHIP." width="100%">
+    <img src="assets/epoch-banner.svg" alt="Nishant Kumar — AI/ML and software developer. TRAIN. BUILD. SHIP." width="100%">
   </a>
 </div>
 
