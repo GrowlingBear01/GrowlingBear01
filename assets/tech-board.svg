@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-labelledby="tt td">
+<title id="tt">Tech I work with</title>
+<desc id="td">A board of seven groups: languages, AI and machine learning, backend and data, frontend and mobile, tools and platforms, and focus areas.</desc>
+<rect x="1" y="1" width="586" height="222" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="20" y="17" width="3" height="16" rx="1.5" fill="#58A6FF"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="0.0s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, Courier, monospace">
+<text x="32" y="31" font-size="14" font-weight="700" letter-spacing="1.2" fill="#E6EDF3">LANGUAGES</text>
+<text x="568" y="30" text-anchor="end" font-size="11" font-weight="400" fill="#6E7681">06 ITEMS</text>
+<text x="20" y="50" font-size="11" font-weight="400" fill="#8B949E">what I write code in</text>
+<rect x="28.0" y="72" width="44" height="44" rx="10" fill="#2B5B84" stroke="#30363D" stroke-width="1"/>
+<text x="50.0" y="99.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFD43B">Py</text>
+<text x="50.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Python</text>
+<rect x="98.0" y="72" width="44" height="44" rx="10" fill="#B07219" stroke="#30363D" stroke-width="1"/>
+<text x="120.0" y="99.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Jv</text>
+<text x="120.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Java</text>
+<rect x="175.5" y="72" width="44" height="44" rx="10" fill="#F7DF1E" stroke="#30363D" stroke-width="1"/>
+<text x="197.5" y="99.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111111">JS</text>
+<text x="197.5" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">JavaScript</text>
+<rect x="253.0" y="72" width="44" height="44" rx="10" fill="#555555" stroke="#30363D" stroke-width="1"/>
+<text x="275.0" y="100.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">C</text>
+<text x="275.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">C</text>
+<rect x="323.0" y="72" width="44" height="44" rx="10" fill="#00599C" stroke="#30363D" stroke-width="1"/>
+<text x="345.0" y="98.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">C++</text>
+<text x="345.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">C++</text>
+<rect x="393.0" y="72" width="44" height="44" rx="10" fill="#00758F" stroke="#30363D" stroke-width="1"/>
+<text x="415.0" y="98.0" text-anchor="middle" font-size="11" font-weight="700" fill="#FFFFFF">SQL</text>
+<text x="415.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">SQL</text>
+</g>
+<rect x="613" y="1" width="586" height="222" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="632" y="17" width="3" height="16" rx="1.5" fill="#3FB950"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="0.4s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, Courier, monospace">
+<text x="644" y="31" font-size="14" font-weight="700" letter-spacing="1.2" fill="#E6EDF3">AI / MACHINE LEARNING</text>
+<text x="1180" y="30" text-anchor="end" font-size="11" font-weight="400" fill="#6E7681">10 ITEMS</text>
+<text x="632" y="50" font-size="11" font-weight="400" fill="#8B949E">models I train and evaluate</text>
+<rect x="640.0" y="72" width="44" height="44" rx="10" fill="#EE4C2C" stroke="#30363D" stroke-width="1"/>
+<text x="662.0" y="99.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Pt</text>
+<text x="662.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">PyTorch</text>
+<rect x="717.5" y="72" width="44" height="44" rx="10" fill="#FF6F00" stroke="#30363D" stroke-width="1"/>
+<text x="739.5" y="99.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">TF</text>
+<text x="739.5" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">TensorFlow</text>
+<rect x="795.0" y="72" width="44" height="44" rx="10" fill="#1E88E5" stroke="#30363D" stroke-width="1"/>
+<text x="817.0" y="99.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">CV</text>
+<text x="817.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">OpenCV</text>
+<rect x="865.0" y="72" width="44" height="44" rx="10" fill="#D00000" stroke="#30363D" stroke-width="1"/>
+<text x="887.0" y="100.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">K</text>
+<text x="887.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Keras</text>
+<rect x="949.0" y="72" width="44" height="44" rx="10" fill="#F7931E" stroke="#30363D" stroke-width="1"/>
+<text x="971.0" y="99.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111111">sk</text>
+<text x="971.0" y="131" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">scikit-learn</text>
+<rect x="641.0" y="148" width="44" height="44" rx="10" fill="#0D9488" stroke="#30363D" stroke-width="1"/>
+<text x="663.0" y="176.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">Y</text>
+<text x="663.0" y="207" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">YOLOv11n</text>
+<rect x="735.0" y="148" width="44" height="44" rx="10" fill="#16A34A" stroke="#30363D" stroke-width="1"/>
+<text x="757.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">EN</text>
+<text x="757.0" y="207" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">EfficientNet-B0</text>
+<rect x="828.0" y="148" width="44" height="44" rx="10" fill="#4D77CF" stroke="#30363D" stroke-width="1"/>
+<text x="850.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">NP</text>
+<text x="850.0" y="207" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">NumPy</text>
+<rect x="898.0" y="148" width="44" height="44" rx="10" fill="#150458" stroke="#30363D" stroke-width="1"/>
+<text x="920.0" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Pd</text>
+<text x="920.0" y="207" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Pandas</text>
+<rect x="975.5" y="148" width="44" height="44" rx="10" fill="#11557C" stroke="#30363D" stroke-width="1"/>
+<text x="997.5" y="175.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Mp</text>
+<text x="997.5" y="207" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Matplotlib</text>
+</g>
+<rect x="1" y="249" width="586" height="222" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="20" y="265" width="3" height="16" rx="1.5" fill="#BC8CFF"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="0.8s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, Courier, monospace">
+<text x="32" y="279" font-size="14" font-weight="700" letter-spacing="1.2" fill="#E6EDF3">BACKEND &amp; DATA</text>
+<text x="568" y="278" text-anchor="end" font-size="11" font-weight="400" fill="#6E7681">09 ITEMS</text>
+<text x="20" y="298" font-size="11" font-weight="400" fill="#8B949E">APIs, services and databases</text>
+<rect x="28.0" y="320" width="44" height="44" rx="10" fill="#009688" stroke="#30363D" stroke-width="1"/>
+<text x="50.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">FA</text>
+<text x="50.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">FastAPI</text>
+<rect x="98.0" y="320" width="44" height="44" rx="10" fill="#339933" stroke="#30363D" stroke-width="1"/>
+<text x="120.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Nd</text>
+<text x="120.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Node.js</text>
+<rect x="168.0" y="320" width="44" height="44" rx="10" fill="#444C56" stroke="#30363D" stroke-width="1"/>
+<text x="190.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#E6EDF3">ex</text>
+<text x="190.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Express</text>
+<rect x="238.0" y="320" width="44" height="44" rx="10" fill="#092E20" stroke="#30363D" stroke-width="1"/>
+<text x="260.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#44B78B">dj</text>
+<text x="260.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Django</text>
+<rect x="318.5" y="320" width="44" height="44" rx="10" fill="#6DB33F" stroke="#30363D" stroke-width="1"/>
+<text x="340.5" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Sp</text>
+<text x="340.5" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Spring Boot</text>
+<rect x="399.0" y="320" width="44" height="44" rx="10" fill="#47A248" stroke="#30363D" stroke-width="1"/>
+<text x="421.0" y="348.1" text-anchor="middle" font-size="17" font-weight="700" fill="#FFFFFF">M</text>
+<text x="421.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">MongoDB</text>
+<rect x="29.0" y="396" width="44" height="44" rx="10" fill="#FFCA28" stroke="#30363D" stroke-width="1"/>
+<text x="51.0" y="423.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111111">Fb</text>
+<text x="51.0" y="455" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Firebase</text>
+<rect x="104.5" y="396" width="44" height="44" rx="10" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+<text x="126.5" y="423.0" text-anchor="middle" font-size="14" font-weight="700" fill="#C9D1D9">{}</text>
+<text x="126.5" y="455" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">REST APIs</text>
+<rect x="211.5" y="396" width="44" height="44" rx="10" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+<text x="233.5" y="422.0" text-anchor="middle" font-size="11" font-weight="700" fill="#C9D1D9">SSE</text>
+<text x="233.5" y="455" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Server-Sent Events</text>
+</g>
+<rect x="613" y="249" width="586" height="222" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="632" y="265" width="3" height="16" rx="1.5" fill="#F778BA"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="1.2s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, Courier, monospace">
+<text x="644" y="279" font-size="14" font-weight="700" letter-spacing="1.2" fill="#E6EDF3">FRONTEND &amp; MOBILE</text>
+<text x="1180" y="278" text-anchor="end" font-size="11" font-weight="400" fill="#6E7681">08 ITEMS</text>
+<text x="632" y="298" font-size="11" font-weight="400" fill="#8B949E">interfaces and mobile apps</text>
+<rect x="640.0" y="320" width="44" height="44" rx="10" fill="#20232A" stroke="#30363D" stroke-width="1"/>
+<text x="662.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#61DAFB">Re</text>
+<text x="662.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">React</text>
+<rect x="710.0" y="320" width="44" height="44" rx="10" fill="#646CFF" stroke="#30363D" stroke-width="1"/>
+<text x="732.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFD028">Vi</text>
+<text x="732.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Vite</text>
+<rect x="780.0" y="320" width="44" height="44" rx="10" fill="#E34F26" stroke="#30363D" stroke-width="1"/>
+<text x="802.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">H5</text>
+<text x="802.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">HTML</text>
+<rect x="850.0" y="320" width="44" height="44" rx="10" fill="#1572B6" stroke="#30363D" stroke-width="1"/>
+<text x="872.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">C3</text>
+<text x="872.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">CSS</text>
+<rect x="920.0" y="320" width="44" height="44" rx="10" fill="#02569B" stroke="#30363D" stroke-width="1"/>
+<text x="942.0" y="347.0" text-anchor="middle" font-size="14" font-weight="700" fill="#47C5FB">Fl</text>
+<text x="942.0" y="379" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Flutter</text>
+<rect x="660.0" y="396" width="44" height="44" rx="10" fill="#3DDC84" stroke="#30363D" stroke-width="1"/>
+<text x="682.0" y="423.0" text-anchor="middle" font-size="14" font-weight="700" fill="#073042">AS</text>
+<text x="682.0" y="455" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Android Studio</text>
+<rect x="751.0" y="396" width="44" height="44" rx="10" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+<text x="773.0" y="423.0" text-anchor="middle" font-size="14" font-weight="700" fill="#C9D1D9">Ko</text>
+<text x="773.0" y="455" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Konva.js</text>
+<rect x="839.0" y="396" width="44" height="44" rx="10" fill="#21262D" stroke="#30363D" stroke-width="1"/>
+<text x="861.0" y="423.0" text-anchor="middle" font-size="14" font-weight="700" fill="#C9D1D9">UI</text>
+<text x="861.0" y="455" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Responsive UI</text>
+</g>
+<rect x="1" y="497" width="586" height="222" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="20" y="513" width="3" height="16" rx="1.5" fill="#D29922"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="1.6s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, Courier, monospace">
+<text x="32" y="527" font-size="14" font-weight="700" letter-spacing="1.2" fill="#E6EDF3">TOOLS &amp; PLATFORMS</text>
+<text x="568" y="526" text-anchor="end" font-size="11" font-weight="400" fill="#6E7681">08 ITEMS</text>
+<text x="20" y="546" font-size="11" font-weight="400" fill="#8B949E">how I build and ship</text>
+<rect x="28.0" y="568" width="44" height="44" rx="10" fill="#F05032" stroke="#30363D" stroke-width="1"/>
+<text x="50.0" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Gt</text>
+<text x="50.0" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Git</text>
+<rect x="98.0" y="568" width="44" height="44" rx="10" fill="#24292F" stroke="#30363D" stroke-width="1"/>
+<text x="120.0" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Gh</text>
+<text x="120.0" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">GitHub</text>
+<rect x="168.0" y="568" width="44" height="44" rx="10" fill="#2496ED" stroke="#30363D" stroke-width="1"/>
+<text x="190.0" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Dk</text>
+<text x="190.0" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Docker</text>
+<rect x="238.0" y="568" width="44" height="44" rx="10" fill="#FF6C37" stroke="#30363D" stroke-width="1"/>
+<text x="260.0" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">Po</text>
+<text x="260.0" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Postman</text>
+<rect x="308.0" y="568" width="44" height="44" rx="10" fill="#E6EDF3" stroke="#30363D" stroke-width="1"/>
+<text x="330.0" y="596.1" text-anchor="middle" font-size="17" font-weight="700" fill="#0D1117">V</text>
+<text x="330.0" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Vercel</text>
+<rect x="42.0" y="644" width="44" height="44" rx="10" fill="#FFD21E" stroke="#30363D" stroke-width="1"/>
+<text x="64.0" y="671.0" text-anchor="middle" font-size="14" font-weight="700" fill="#111111">HF</text>
+<text x="64.0" y="703" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Hugging Face</text>
+<rect x="162.0" y="644" width="44" height="44" rx="10" fill="#4285F4" stroke="#30363D" stroke-width="1"/>
+<text x="184.0" y="671.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">EE</text>
+<text x="184.0" y="703" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Google Earth Engine</text>
+<rect x="272.5" y="644" width="44" height="44" rx="10" fill="#FF4B4B" stroke="#30363D" stroke-width="1"/>
+<text x="294.5" y="671.0" text-anchor="middle" font-size="14" font-weight="700" fill="#FFFFFF">St</text>
+<text x="294.5" y="703" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Streamlit</text>
+</g>
+<rect x="613" y="497" width="586" height="222" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2"/>
+<rect x="632" y="513" width="3" height="16" rx="1.5" fill="#BC8CFF"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.8s" begin="2.0s" repeatCount="indefinite"/></rect>
+<g font-family="Courier New, Courier, monospace">
+<text x="644" y="527" font-size="14" font-weight="700" letter-spacing="1.2" fill="#E6EDF3">FOCUS &amp; EXPLORING</text>
+<text x="1180" y="526" text-anchor="end" font-size="11" font-weight="400" fill="#6E7681">09 ITEMS</text>
+<text x="632" y="546" font-size="11" font-weight="400" fill="#8B949E">what I solve and learn next</text>
+<rect x="663.0" y="568" width="44" height="44" rx="10" fill="#2A1A24" stroke="#30363D" stroke-width="1"/>
+<text x="685.0" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#F778BA">CV</text>
+<text x="685.0" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Computer vision</text>
+<rect x="761.5" y="568" width="44" height="44" rx="10" fill="#2A1A24" stroke="#30363D" stroke-width="1"/>
+<text x="783.5" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#F778BA">ML</text>
+<text x="783.5" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Applied ML</text>
+<rect x="857.0" y="568" width="44" height="44" rx="10" fill="#2A1A24" stroke="#30363D" stroke-width="1"/>
+<text x="879.0" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#F778BA">FS</text>
+<text x="879.0" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Full-stack web</text>
+<rect x="971.5" y="568" width="44" height="44" rx="10" fill="#2A1A24" stroke="#30363D" stroke-width="1"/>
+<text x="993.5" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#F778BA">VO</text>
+<text x="993.5" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Voice interfaces</text>
+<rect x="1095.5" y="568" width="44" height="44" rx="10" fill="#2A1A24" stroke="#30363D" stroke-width="1"/>
+<text x="1117.5" y="595.0" text-anchor="middle" font-size="14" font-weight="700" fill="#F778BA">HL</text>
+<text x="1117.5" y="627" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Human-in-the-loop</text>
+<rect x="644.5" y="644" width="44" height="44" rx="10" fill="#2A2414" stroke="#30363D" stroke-width="1"/>
+<text x="666.5" y="671.0" text-anchor="middle" font-size="14" font-weight="700" fill="#D29922">AI</text>
+<text x="666.5" y="703" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">AI agents</text>
+<rect x="755.0" y="644" width="44" height="44" rx="10" fill="#2A2414" stroke="#30363D" stroke-width="1"/>
+<text x="777.0" y="671.0" text-anchor="middle" font-size="14" font-weight="700" fill="#D29922">BE</text>
+<text x="777.0" y="703" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Backend engineering</text>
+<rect x="887.5" y="644" width="44" height="44" rx="10" fill="#2A2414" stroke="#30363D" stroke-width="1"/>
+<text x="909.5" y="671.0" text-anchor="middle" font-size="14" font-weight="700" fill="#D29922">MD</text>
+<text x="909.5" y="703" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">Model deployment</text>
+<rect x="985.0" y="644" width="44" height="44" rx="10" fill="#2A2414" stroke="#30363D" stroke-width="1"/>
+<text x="1007.0" y="671.0" text-anchor="middle" font-size="14" font-weight="700" fill="#D29922">LL</text>
+<text x="1007.0" y="703" text-anchor="middle" font-size="10.5" font-weight="400" fill="#8B949E">LLM apps</text>
+</g>
+</svg>

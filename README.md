@@ -20,25 +20,9 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 
 ## 📊 GitHub at a glance
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <b>Most used languages</b><br><br>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true&theme=github_dark">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true" alt="Top languages" height="165">
-      </picture>
-    </td>
-    <td valign="top" width="50%">
-      <b>At a glance</b><br><br>
-      <a href="https://github.com/GrowlingBear01?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FGrowlingBear01&query=%24.public_repos&label=Public%20repos&color=2ea44f&labelColor=0d1117&style=for-the-badge&logo=github&logoColor=white" alt="Public repositories"></a><br><br>
-      <b>Flagship builds</b> — CropSafe Advisor · Matty Design Tool · SahayakAI<br>
-      <b>Focus</b> — Applied ML · Computer vision · Full-stack<br>
-      <b>Currently building</b> — SahayakAI<br>
-      <b>Open to</b> — AI/ML, data and software roles
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/glance.svg" alt="GitHub at a glance: 22 public repositories, 3 flagship builds, core languages Python and C++, open to work" width="100%">
+</p>
 
 ## 🛠️ Tech I work with
 
@@ -46,52 +30,21 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
   <img src="assets/tech-ticker.svg" alt="Python, PyTorch, TensorFlow, OpenCV, FastAPI, React, Node.js, MongoDB, Docker, Git, Flutter, Firebase" width="100%">
 </p>
 
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <b>Languages</b><br><br>
-      <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,mysql&perline=6" alt="Languages"><br>
-      <code>Python</code> <code>Java</code> <code>JavaScript</code> <code>C</code> <code>C++</code> <code>SQL</code>
-    </td>
-    <td valign="top" width="50%">
-      <b>AI / Machine Learning</b><br><br>
-      <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=6" alt="AI and ML"><br>
-      <code>Keras</code> <code>scikit-learn</code> <code>YOLOv11n</code> <code>EfficientNet-B0</code> <code>NumPy</code> <code>Pandas</code> <code>Matplotlib</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Backend &amp; data</b><br><br>
-      <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django,spring,mongodb,firebase&perline=4" alt="Backend and data"><br>
-      <code>REST APIs</code> <code>Server-Sent Events</code>
-    </td>
-    <td valign="top">
-      <b>Frontend &amp; mobile</b><br><br>
-      <img src="https://skillicons.dev/icons?i=react,vite,html,css,flutter,androidstudio&perline=6" alt="Frontend and mobile"><br>
-      <code>Konva.js</code> <code>Responsive UI</code>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <b>Tools &amp; platforms</b><br><br>
-      <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&perline=5" alt="Tools and platforms"><br>
-      <code>Hugging Face</code> <code>Google Earth Engine</code> <code>Streamlit</code>
-    </td>
-    <td valign="top">
-      <b>Focus areas</b><br><br>
-      <code>Computer vision</code> <code>Applied ML</code> <code>Full-stack web</code> <code>Voice interfaces</code><br><br>
-      Data preparation → model training → evaluation → usable interface.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="assets/tech-board.svg" alt="Tech board: languages, AI and machine learning, backend and data, frontend and mobile, tools and platforms, focus and exploring" width="100%">
+</p>
 
 ## 📌 Featured projects
 
-| Project | What it does | Built with | Status |
-|---|---|---|---|
-| [**CropSafe Advisor**](https://github.com/GrowlingBear01/CropSafe_Advisor) | Two-stage plant disease pipeline: leaf detection, classification across 38 classes on 54K+ PlantVillage images, and a Gemini advisory layer for treatment and prevention. | `PyTorch` `YOLOv11n` `EfficientNet-B0` `OpenCV` | 🟡 Prototype |
-| [**Matty Design Tool**](https://matty-design-tool-eight.vercel.app/) ([repo](https://github.com/GrowlingBear01/matty-design-tool)) | Full-stack design editor: Konva.js canvas, templates, undo/redo, auth, image uploads, saved designs and PNG/PDF export. | `React` `Vite` `Node.js` `Express` `MongoDB` `Docker` | 🟢 Live demo |
-| [**SahayakAI**](https://github.com/GrowlingBear01/SahayakAI) | Voice-first Hindi + English assistant: Gemini task planning, form validation, live progress and a human approval gate. | `React` `FastAPI` `Gemini` `SSE` | 🔵 In progress |
+<p align="center">
+  <img src="assets/projects.svg" alt="Featured projects: CropSafe Advisor (prototype), Matty Design Tool (live demo) and SahayakAI (in progress)" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://github.com/GrowlingBear01/CropSafe_Advisor"><b>CropSafe Advisor</b></a> &nbsp;·&nbsp;
+  <a href="https://matty-design-tool-eight.vercel.app/"><b>Matty Design Tool — live demo</b></a> (<a href="https://github.com/GrowlingBear01/matty-design-tool">repo</a>) &nbsp;·&nbsp;
+  <a href="https://github.com/GrowlingBear01/SahayakAI"><b>SahayakAI</b></a>
+</p>
 
 **More projects:** [FitWave](https://github.com/GrowlingBear01/FitWave) · [Change Detection](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) · [Emotion Detection from Text](https://github.com/GrowlingBear01/Emotion_Detection_from_Text) · [Customer Segmentation](https://github.com/GrowlingBear01/Customer-Segmentation) · [Handwritten Digit Clustering](https://github.com/GrowlingBear01/Handwritten-Digit-Clustering-DBSCAN-PCA-)
 
@@ -125,6 +78,6 @@ I start with the data, train and test the model, measure the result and ship it 
 <p>
   <a href="https://nishant-portfolio-indol.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nishant--portfolio--indol.vercel.app-2ea44f?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/nishant-singh-000065298/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:Nishant.k.singh50@gmail.com"><img src="https://img.shields.io/badge/Email-Nishant.k.singh50@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:Nishant.K.singh50@gmail.com"><img src="https://img.shields.io/badge/Email-Nishant.k.singh50@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://nishant-portfolio-indol.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111111?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume"></a>
 </p>
