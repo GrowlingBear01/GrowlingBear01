@@ -78,6 +78,6 @@ I start with the data, train and test the model, measure the result and ship it 
 <p>
   <a href="https://nishant-portfolio-indol.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nishant--portfolio--indol.vercel.app-2ea44f?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/nishant-singh-000065298/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:Nishant.K.singh50@gmail.com"><img src="https://img.shields.io/badge/Email-Nishant.k.singh50@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:Nishant.k.singh50@gmail.com"><img src="https://img.shields.io/badge/Email-Nishant.k.singh50@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://nishant-portfolio-indol.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111111?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume"></a>
 </p>
