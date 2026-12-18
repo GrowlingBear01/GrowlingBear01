@@ -4,68 +4,86 @@
   </a>
 </div>
 
-```text
-$ whoami
-Nishant Kumar — AI/ML and software developer · Gwalior, India
+## Hi, I'm Nishant 👋
 
-$ cat focus.txt
-Applied machine learning · computer vision · data science · full-stack
+I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity University Madhya Pradesh, class of 2027. I turn ideas into working products — from computer vision systems for plant disease detection to full-stack web apps and voice assistants.
 
-$ cat rule.txt
-Report measured accuracy. Name the limits. Label the status.
-```
+- 🔭 Currently building **SahayakAI** — a Hindi + English voice-first assistant with a human approval gate before any submission.
+- 🌱 Exploring AI agents, backend engineering and model deployment.
+- 🧪 Working rule: report measured accuracy, name the limits, label the status.
+- 💼 Open to AI/ML, data and software engineering internships and full-time roles.
+- 📫 Reach me on [LinkedIn](https://www.linkedin.com/in/nishant-singh-000065298/) or at [Nishant.k.singh50@gmail.com](mailto:Nishant.k.singh50@gmail.com).
+
+## 📊 GitHub at a glance
 
 <p align="center">
-  <a href="https://nishant-portfolio-indol.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-VIEW%20SITE-D8FF3E?style=for-the-badge&labelColor=0E0E0C" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/nishant-singh-000065298/"><img src="https://img.shields.io/badge/LINKEDIN-CONNECT-2C4BFF?style=for-the-badge&labelColor=0E0E0C&logo=linkedin&logoColor=F2EEE2" alt="LinkedIn"></a>
-  <a href="mailto:Nishant.k.singh50@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SAY%20HELLO-FF5A1F?style=for-the-badge&labelColor=0E0E0C&logo=gmail&logoColor=F2EEE2" alt="Email"></a>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&theme=github_dark&hide_border=true">
+    <img src="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&hide_border=true" alt="Nishant's GitHub stats" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true&theme=github_dark">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true" alt="Top languages" height="165">
+  </picture>
 </p>
 
----
+## 🛠️ Tech I work with
 
-## 01 / Selected work
+**Languages**  
+<img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,mysql&perline=8" alt="Languages">
 
-| # | Project | What it does | Stack | Status |
-|---|---|---|---|---|
-| 01 | [**CropSafe Advisor**](https://github.com/GrowlingBear01/CropSafe_Advisor) | Two-stage plant disease pipeline: YOLOv11n finds the leaf, EfficientNet-B0 classifies the disease across 38 classes trained on 54K+ PlantVillage images, and a Gemini layer gives treatment and prevention advice. | `PyTorch` `YOLOv11n` `EfficientNet-B0` `Gemini` `OpenCV` `Hugging Face` | `PROTOTYPE` |
-| 02 | [**Matty Design Tool**](https://matty-design-tool-eight.vercel.app/) · [repo](https://github.com/GrowlingBear01/matty-design-tool) | Full-stack graphic design editor with a Konva.js canvas, templates, undo/redo, authentication, image uploads, saved designs and PNG/PDF export. | `React` `Vite` `Konva.js` `Node.js` `Express` `MongoDB` `Docker` | `LIVE DEMO` |
-| 03 | [**SahayakAI**](https://github.com/GrowlingBear01/SahayakAI) | Hindi and English voice-first assistant: Gemini task planning, form field validation, live progress and a human approval gate before any submission. | `React` `FastAPI` `Gemini` `SSE` `Speech APIs` | `IN PROGRESS` |
+**AI / ML**  
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,numpy&perline=8" alt="AI and ML">
 
-**More on GitHub**
+`Keras` · `scikit-learn` · `YOLOv11n` · `EfficientNet-B0` · `Pandas` · `Matplotlib`
 
-- [**FitWave**](https://github.com/GrowlingBear01/FitWave) — Flutter fitness app with Firebase.
-- [**Change Detection**](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) — satellite imagery prototype for deforestation and water reserves, built with U-Net.
-- [**Emotion Detection from Text**](https://github.com/GrowlingBear01/Emotion_Detection_from_Text) — TensorFlow/Keras emotion classifier from my GNCIPL internship.
-- [**Customer Segmentation**](https://github.com/GrowlingBear01/Customer-Segmentation) — clustering experiment with scikit-learn.
-- [**Handwritten Digit Clustering**](https://github.com/GrowlingBear01/Handwritten-Digit-Clustering-DBSCAN-PCA-) — DBSCAN and PCA notebook.
+**Backend & data**  
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django,spring,mongodb,firebase&perline=8" alt="Backend">
 
----
+`REST APIs` · `Server-Sent Events`
 
-## 02 / Stack
+**Frontend & mobile**  
+<img src="https://skillicons.dev/icons?i=react,vite,html,css,flutter,androidstudio&perline=8" alt="Frontend and mobile">
 
-| Layer | Tools |
-|---|---|
-| **Languages** | `Python` `Java` `JavaScript` `C` `C++` `SQL` |
-| **AI / ML** | `PyTorch` `TensorFlow` `Keras` `scikit-learn` `YOLO` `EfficientNet` `OpenCV` `Pandas` `NumPy` `Matplotlib` |
-| **Backend** | `FastAPI` `Node.js` `Express` `Django` `Spring Boot` `REST APIs` |
-| **Frontend & mobile** | `React` `Vite` `HTML` `CSS` `Konva.js` `Flutter` `Android` |
-| **Data & tools** | `MongoDB` `MySQL` `Firebase` `Git` `Docker` `Postman` `Hugging Face` |
+`Konva.js`
 
----
+**Tools**  
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel&perline=8" alt="Tools">
 
-## 03 / Background
+`Hugging Face` · `Google Earth Engine` · `Streamlit`
 
-- **Education** — B.Tech CSE (AI/ML), Amity University Madhya Pradesh, class of 2027. CGPA 7.56 / 10.0.
-- **Experience** — AI-ML internship at GlobalNext Consulting India (Aug–Sept 2025): emotion classification and EDA on retail and cybercrime datasets. AICTE AI-ML virtual internship: completed.
-- **Certifications** — AI-ML virtual internship (AICTE) · Data Science Master (EduSkills, Siemens) · Machine Learning and Image Processing (Nasscom Foundation) · Android (EduSkills, Google for Developers) · Docker and Kubernetes (Nasscom Foundation).
+## 📌 Featured projects
 
----
+| Project | What it does | Built with | Status |
+|---|---|---|---|
+| [**CropSafe Advisor**](https://github.com/GrowlingBear01/CropSafe_Advisor) | Two-stage plant disease pipeline: leaf detection, classification across 38 classes on 54K+ PlantVillage images, and a Gemini advisory layer for treatment and prevention. | `PyTorch` `YOLOv11n` `EfficientNet-B0` `OpenCV` | 🟡 Prototype |
+| [**Matty Design Tool**](https://matty-design-tool-eight.vercel.app/) ([repo](https://github.com/GrowlingBear01/matty-design-tool)) | Full-stack design editor: Konva.js canvas, templates, undo/redo, auth, image uploads, saved designs and PNG/PDF export. | `React` `Vite` `Node.js` `Express` `MongoDB` `Docker` | 🟢 Live demo |
+| [**SahayakAI**](https://github.com/GrowlingBear01/SahayakAI) | Voice-first Hindi + English assistant: Gemini task planning, form validation, live progress and a human approval gate. | `React` `FastAPI` `Gemini` `SSE` | 🔵 In progress |
 
-## 04 / Connect
+**More projects:** [FitWave](https://github.com/GrowlingBear01/FitWave) · [Change Detection](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) · [Emotion Detection from Text](https://github.com/GrowlingBear01/Emotion_Detection_from_Text) · [Customer Segmentation](https://github.com/GrowlingBear01/Customer-Segmentation) · [Handwritten Digit Clustering](https://github.com/GrowlingBear01/Handwritten-Digit-Clustering-DBSCAN-PCA-)
 
-- **Portfolio:** [nishant-portfolio-indol.vercel.app](https://nishant-portfolio-indol.vercel.app/)
-- **Resume:** [resume.pdf](https://nishant-portfolio-indol.vercel.app/resume.pdf)
-- **LinkedIn:** [nishant-singh-000065298](https://www.linkedin.com/in/nishant-singh-000065298/)
-- **Email:** [Nishant.k.singh50@gmail.com](mailto:Nishant.k.singh50@gmail.com)
+## 🎓 Experience & education
 
-<p align="center"><sub><code>EPOCH — every project starts a new era.</code></sub></p>
+- **AI-ML Intern**, GlobalNext Consulting India *(Aug–Sept 2025)* — built a TensorFlow/Keras emotion classification model and ran EDA on retail and cybercrime datasets.
+- **AI-ML Virtual Intern**, AICTE — project-based machine learning training.
+- **B.Tech CSE (AI/ML)**, Amity University Madhya Pradesh — class of 2027, CGPA 7.56 / 10.0.
+
+<details>
+<summary><b>Certifications</b></summary>
+
+- AI-ML Virtual Internship — AICTE
+- Data Science Master Virtual Internship — EduSkills, supported by Siemens
+- Machine Learning and Image Processing — Nasscom Foundation (thingQubator)
+- EduSkills TECH CAMP on Google Android — supported by Google for Developers
+- Introduction to Docker and Kubernetes — thingQbator, Nasscom Foundation
+
+</details>
+
+## 🔗 Connect
+
+<p>
+  <a href="https://nishant-portfolio-indol.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-nishant--portfolio--indol.vercel.app-2ea44f?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/nishant-singh-000065298/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:Nishant.k.singh50@gmail.com"><img src="https://img.shields.io/badge/Email-Nishant.k.singh50@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://nishant-portfolio-indol.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-111111?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume"></a>
+</p>
