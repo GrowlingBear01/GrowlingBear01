@@ -31,7 +31,7 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 </p>
 
 <p align="center">
-  <img src="assets/tech-board.svg" alt="Tech board: languages, AI and machine learning, backend and data, frontend and mobile, tools and platforms, focus and exploring" width="100%">
+  <img src="assets/tech-stack.svg" alt="Tech board: languages, AI and machine learning, backend and data, frontend and mobile, tools and platforms, focus and exploring" width="100%">
 </p>
 
 ## 04 / Featured projects

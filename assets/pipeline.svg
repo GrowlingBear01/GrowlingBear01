@@ -18,23 +18,23 @@
 <line x1="735" y1="144.0" x2="750" y2="144.0" stroke="#D8FF3E" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="0.8s" repeatCount="indefinite"/></line>
 <polygon points="750,137.0 762,144.0 750,151.0" fill="#D8FF3E"/>
 <rect x="24" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
-<text x="40" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">01 / DATA</text>
-<text x="40" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">DATA PREPARATION</text>
+<text x="40" y="117" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#D8FF3E">01 / DATA</text>
+<text x="40" y="145" font-family="Courier New, Courier, monospace" font-size="18" font-weight="700" fill="#F2EEE2">DATA PREPARATION</text>
 <text x="40" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">clean · label · split</text>
 <rect x="24" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;0.2;0.24;0.26;1" dur="4.8s" repeatCount="indefinite"/></rect>
 <rect x="270" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
-<text x="286" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">02 / MODEL</text>
-<text x="286" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">MODEL TRAINING</text>
+<text x="286" y="117" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#D8FF3E">02 / MODEL</text>
+<text x="286" y="145" font-family="Courier New, Courier, monospace" font-size="18" font-weight="700" fill="#F2EEE2">MODEL TRAINING</text>
 <text x="286" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">PyTorch · YOLO · Keras</text>
 <rect x="270" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.27;0.45;0.48;1" dur="4.8s" repeatCount="indefinite"/></rect>
 <rect x="516" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
-<text x="532" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">03 / EVAL</text>
-<text x="532" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">EVALUATION</text>
+<text x="532" y="117" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#D8FF3E">03 / EVAL</text>
+<text x="532" y="145" font-family="Courier New, Courier, monospace" font-size="18" font-weight="700" fill="#F2EEE2">EVALUATION</text>
 <text x="532" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">accuracy + limits</text>
 <rect x="516" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.52;0.7;0.73;1" dur="4.8s" repeatCount="indefinite"/></rect>
 <rect x="762" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
-<text x="778" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">04 / SHIP</text>
-<text x="778" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">SHIP</text>
+<text x="778" y="117" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#D8FF3E">04 / SHIP</text>
+<text x="778" y="145" font-family="Courier New, Courier, monospace" font-size="18" font-weight="700" fill="#F2EEE2">SHIP</text>
 <text x="778" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">API · UI · Docker</text>
 <rect x="762" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.75;0.77;0.95;0.98;1" dur="4.8s" repeatCount="indefinite"/></rect>
 </svg>
