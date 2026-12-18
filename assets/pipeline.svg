@@ -1,59 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-labelledby="title desc">
-  <title id="title">How I build: a four-step pipeline</title>
-  <desc id="desc">Animated diagram showing four steps: data preparation, model training, evaluation and ship, with flowing connectors and a highlighted step in sequence.</desc>
-
-  <rect x="1" y="1" width="1198" height="148" rx="10" fill="#161B22" stroke="#30363D" stroke-width="2"/>
-
-  <g font-family="Courier New, Courier, monospace" font-weight="700">
-    <text x="24" y="29" font-size="12" letter-spacing="2" fill="#8B949E">HOW I BUILD / PIPELINE</text>
-    <text x="1176" y="29" text-anchor="end" font-size="12" letter-spacing="2" fill="#3FB950">DATA → MODEL → EVAL → SHIP</text>
-
-    <!-- connectors -->
-    <g stroke="#3FB950" stroke-width="2" stroke-dasharray="5 5">
-      <line x1="276" y1="85" x2="308" y2="85"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite"/></line>
-      <line x1="570" y1="85" x2="602" y2="85"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite"/></line>
-      <line x1="864" y1="85" x2="896" y2="85"><animate attributeName="stroke-dashoffset" from="20" to="0" dur="0.8s" repeatCount="indefinite"/></line>
-    </g>
-    <g fill="#3FB950">
-      <polygon points="308,79 318,85 308,91"/>
-      <polygon points="602,79 612,85 602,91"/>
-      <polygon points="896,79 906,85 896,91"/>
-    </g>
-
-    <!-- step 01 -->
-    <rect x="24" y="46" width="250" height="78" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-    <text x="40" y="68" font-size="11" letter-spacing="2" fill="#3FB950">01 / DATA</text>
-    <text x="40" y="92" font-size="15" fill="#E6EDF3">DATA PREPARATION</text>
-    <text x="40" y="110" font-size="11" fill="#8B949E">clean · label · split</text>
-    <rect x="24" y="46" width="250" height="78" rx="8" fill="none" stroke="#3FB950" stroke-width="2" opacity="1">
-      <animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;0.2;0.24;0.26;1" dur="4.8s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- step 02 -->
-    <rect x="318" y="46" width="250" height="78" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-    <text x="334" y="68" font-size="11" letter-spacing="2" fill="#3FB950">02 / MODEL</text>
-    <text x="334" y="92" font-size="15" fill="#E6EDF3">MODEL TRAINING</text>
-    <text x="334" y="110" font-size="11" fill="#8B949E">PyTorch · YOLO · Keras</text>
-    <rect x="318" y="46" width="250" height="78" rx="8" fill="none" stroke="#3FB950" stroke-width="2" opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.27;0.45;0.48;1" dur="4.8s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- step 03 -->
-    <rect x="612" y="46" width="250" height="78" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-    <text x="628" y="68" font-size="11" letter-spacing="2" fill="#3FB950">03 / EVAL</text>
-    <text x="628" y="92" font-size="15" fill="#E6EDF3">EVALUATION</text>
-    <text x="628" y="110" font-size="11" fill="#8B949E">measured accuracy + limits</text>
-    <rect x="612" y="46" width="250" height="78" rx="8" fill="none" stroke="#3FB950" stroke-width="2" opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.52;0.7;0.73;1" dur="4.8s" repeatCount="indefinite"/>
-    </rect>
-
-    <!-- step 04 -->
-    <rect x="906" y="46" width="250" height="78" rx="8" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
-    <text x="922" y="68" font-size="11" letter-spacing="2" fill="#3FB950">04 / SHIP</text>
-    <text x="922" y="92" font-size="15" fill="#E6EDF3">SHIP</text>
-    <text x="922" y="110" font-size="11" fill="#8B949E">API · UI · Docker</text>
-    <rect x="906" y="46" width="250" height="78" rx="8" fill="none" stroke="#3FB950" stroke-width="2" opacity="0">
-      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.75;0.77;0.95;0.98;1" dur="4.8s" repeatCount="indefinite"/>
-    </rect>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" width="1000" height="220" role="img" aria-labelledby="t d">
+<title id="t">How I build: a four-step pipeline</title>
+<desc id="d">Animated diagram showing four steps: data preparation, model training, evaluation and ship, with flowing connectors and a highlighted step in sequence.</desc>
+<rect x="1" y="1" width="998" height="218" fill="#0E0E0C" stroke="#F2EEE2" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="38" fill="#161613"/>
+<path d="M2 40H998" stroke="#F2EEE2" stroke-width="2"/>
+<rect x="16" y="16" width="10" height="10" fill="#FF5A1F"/>
+<rect x="34" y="16" width="10" height="10" fill="#D8FF3E"/>
+<rect x="52" y="16" width="10" height="10" fill="#2C4BFF"/>
+<text x="78" y="27" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#A9A494">pipeline.log</text>
+<text x="982" y="27" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#D8FF3E">EPOCH® / 2026</text>
+<text x="24" y="74" font-family="Courier New, Courier, monospace" font-size="15" font-weight="700" letter-spacing="1.8" fill="#A9A494">FIG. 05 / HOW I BUILD</text>
+<text x="976" y="74" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="15" font-weight="700" letter-spacing="1.8" fill="#D8FF3E">DATA → MODEL → EVAL → SHIP</text>
+<line x1="243" y1="144.0" x2="258" y2="144.0" stroke="#D8FF3E" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="0.8s" repeatCount="indefinite"/></line>
+<polygon points="258,137.0 270,144.0 258,151.0" fill="#D8FF3E"/>
+<line x1="489" y1="144.0" x2="504" y2="144.0" stroke="#D8FF3E" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="0.8s" repeatCount="indefinite"/></line>
+<polygon points="504,137.0 516,144.0 504,151.0" fill="#D8FF3E"/>
+<line x1="735" y1="144.0" x2="750" y2="144.0" stroke="#D8FF3E" stroke-width="3" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" from="24" to="0" dur="0.8s" repeatCount="indefinite"/></line>
+<polygon points="750,137.0 762,144.0 750,151.0" fill="#D8FF3E"/>
+<rect x="24" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
+<text x="40" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">01 / DATA</text>
+<text x="40" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">DATA PREPARATION</text>
+<text x="40" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">clean · label · split</text>
+<rect x="24" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="1;1;0;0;0" keyTimes="0;0.2;0.24;0.26;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<rect x="270" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
+<text x="286" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">02 / MODEL</text>
+<text x="286" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">MODEL TRAINING</text>
+<text x="286" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">PyTorch · YOLO · Keras</text>
+<rect x="270" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.25;0.27;0.45;0.48;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<rect x="516" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
+<text x="532" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">03 / EVAL</text>
+<text x="532" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">EVALUATION</text>
+<text x="532" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">accuracy + limits</text>
+<rect x="516" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.5;0.52;0.7;0.73;1" dur="4.8s" repeatCount="indefinite"/></rect>
+<rect x="762" y="90" width="214" height="108" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
+<text x="778" y="117" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="2" fill="#D8FF3E">04 / SHIP</text>
+<text x="778" y="145" font-family="Courier New, Courier, monospace" font-size="17" font-weight="700" fill="#F2EEE2">SHIP</text>
+<text x="778" y="170" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" fill="#A9A494">API · UI · Docker</text>
+<rect x="762" y="90" width="214" height="108" fill="none" stroke="#D8FF3E" stroke-width="3" opacity="1"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.75;0.77;0.95;0.98;1" dur="4.8s" repeatCount="indefinite"/></rect>
 </svg>
