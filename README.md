@@ -18,8 +18,8 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&theme=github_dark&hide_border=true">
-    <img src="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&hide_border=true" alt="Nishant's GitHub stats" height="165">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&rank_icon=github&theme=github_dark&hide_border=true">
+    <img src="https://github-readme-stats.vercel.app/api?username=GrowlingBear01&show_icons=true&rank_icon=github&hide_border=true" alt="Nishant's GitHub stats" height="165">
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=GrowlingBear01&layout=compact&langs_count=6&hide_border=true&theme=github_dark">
@@ -33,9 +33,9 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 <img src="https://skillicons.dev/icons?i=python,java,javascript,c,cpp,mysql&perline=8" alt="Languages">
 
 **AI / ML**  
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,numpy&perline=8" alt="AI and ML">
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv&perline=8" alt="AI and ML">
 
-`Keras` · `scikit-learn` · `YOLOv11n` · `EfficientNet-B0` · `Pandas` · `Matplotlib`
+`Keras` · `scikit-learn` · `YOLOv11n` · `EfficientNet-B0` · `NumPy` · `Pandas` · `Matplotlib`
 
 **Backend & data**  
 <img src="https://skillicons.dev/icons?i=fastapi,nodejs,express,django,spring,mongodb,firebase&perline=8" alt="Backend">
