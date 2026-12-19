@@ -33,7 +33,7 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 **Languages**
 <p align="center">
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/python.svg?color=FFD43B" width="40" alt="Python" title="Python">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openjdk.svg?color=9CA3AF" width="40" alt="Java" title="Java">&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openjdk.svg?color=FFFFFF"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openjdk.svg?color=000000" width="40" alt="Java" title="Java"></picture>&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/javascript.svg?color=F7DF1E" width="40" alt="JavaScript" title="JavaScript">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/c.svg?color=A8B9CC" width="40" alt="C" title="C">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cplusplus.svg?color=00599C" width="40" alt="C++" title="C++">&nbsp;
@@ -56,7 +56,7 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 <p align="center">
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/fastapi.svg?color=009688" width="40" alt="FastAPI" title="FastAPI">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/nodedotjs.svg?color=339933" width="40" alt="Node.js" title="Node.js">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/express.svg?color=9CA3AF" width="40" alt="Express" title="Express">&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/express.svg?color=FFFFFF"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/express.svg?color=000000" width="40" alt="Express" title="Express"></picture>&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/django.svg?color=44B78B" width="40" alt="Django" title="Django">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/springboot.svg?color=6DB33F" width="40" alt="Spring Boot" title="Spring Boot">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mongodb.svg?color=47A248" width="40" alt="MongoDB" title="MongoDB">&nbsp;
@@ -78,10 +78,10 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 **Tools & Platforms**
 <p align="center">
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/git.svg?color=F05032" width="40" alt="Git" title="Git">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/github.svg?color=9CA3AF" width="40" alt="GitHub" title="GitHub">&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/github.svg?color=FFFFFF"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/github.svg?color=000000" width="40" alt="GitHub" title="GitHub"></picture>&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/docker.svg?color=2496ED" width="40" alt="Docker" title="Docker">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/postman.svg?color=FF6C37" width="40" alt="Postman" title="Postman">&nbsp;
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vercel.svg?color=9CA3AF" width="40" alt="Vercel" title="Vercel">&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vercel.svg?color=FFFFFF"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vercel.svg?color=000000" width="40" alt="Vercel" title="Vercel"></picture>&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/huggingface.svg?color=FFD21E" width="40" alt="Hugging Face" title="Hugging Face">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/googleearthengine.svg?color=4285F4" width="40" alt="Google Earth Engine" title="Google Earth Engine">&nbsp;
   <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/streamlit.svg?color=FF4B4B" width="40" alt="Streamlit" title="Streamlit">
