@@ -37,13 +37,15 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 ## 04 / Featured projects
 
 <p align="center">
-  <img src="assets/projects.svg" alt="Featured projects: CropSafe Advisor (prototype), Matty Design Tool (live demo) and SahayakAI (in progress)" width="100%">
+  <a href="https://github.com/GrowlingBear01/CropSafe_Advisor"><img src="assets/project-cropsafe.svg" alt="CropSafe Advisor: prototype project card" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/GrowlingBear01/CropSafe_Advisor"><b>CropSafe Advisor</b></a> &nbsp;·&nbsp;
-  <a href="https://matty-design-tool-eight.vercel.app/"><b>Matty Design Tool — live demo</b></a> (<a href="https://github.com/GrowlingBear01/matty-design-tool">repo</a>) &nbsp;·&nbsp;
-  <a href="https://github.com/GrowlingBear01/SahayakAI"><b>SahayakAI</b></a>
+  <a href="https://matty-design-tool-eight.vercel.app/"><img src="assets/project-matty.svg" alt="Matty Design Tool: live demo project card" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/GrowlingBear01/SahayakAI"><img src="assets/project-sahayak.svg" alt="SahayakAI: in progress project card" width="100%"></a>
 </p>
 
 **More projects:** [FitWave](https://github.com/GrowlingBear01/FitWave) · [Change Detection](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) · [Emotion Detection from Text](https://github.com/GrowlingBear01/Emotion_Detection_from_Text) · [Customer Segmentation](https://github.com/GrowlingBear01/Customer-Segmentation) · [Handwritten Digit Clustering](https://github.com/GrowlingBear01/Handwritten-Digit-Clustering-DBSCAN-PCA-)
