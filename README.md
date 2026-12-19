@@ -36,7 +36,7 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
   <img src="https://cdn.simpleicons.org/openjdk/9CA3AF" width="40" alt="Java" title="Java">&nbsp;
   <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="40" alt="JavaScript" title="JavaScript">&nbsp;
   <img src="https://cdn.simpleicons.org/c/A8B9CC" width="40" alt="C" title="C">&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/00599C" width="40" alt="C++" title="C++">&nbsp;
+  <img src="https://cdn.simpleicons.org/cplusplus/00599C/8CA0FF" width="40" alt="C++" title="C++">&nbsp;
   <code>SQL</code>
 </p>
 
@@ -45,10 +45,10 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
   <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="40" alt="PyTorch" title="PyTorch">&nbsp;
   <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="40" alt="TensorFlow" title="TensorFlow">&nbsp;
   <img src="https://cdn.simpleicons.org/opencv/1E88E5" width="40" alt="OpenCV" title="OpenCV">&nbsp;
-  <img src="https://cdn.simpleicons.org/keras/D00000" width="40" alt="Keras" title="Keras">&nbsp;
+  <img src="https://cdn.simpleicons.org/keras/D00000/FF6B6B" width="40" alt="Keras" title="Keras">&nbsp;
   <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="40" alt="scikit-learn" title="scikit-learn">&nbsp;
   <img src="https://cdn.simpleicons.org/numpy/4D77CF" width="40" alt="NumPy" title="NumPy">&nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/150458" width="40" alt="Pandas" title="Pandas">&nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/150458/E6EDF3" width="40" alt="Pandas" title="Pandas">&nbsp;
   <code>YOLOv11n</code>&nbsp;<code>EfficientNet-B0</code>&nbsp;<code>Matplotlib</code>
 </p>
 
@@ -135,7 +135,7 @@ For software work I scope the feature, build the API and UI, test the flows and 
 - Data Science Master Virtual Internship — EduSkills, supported by Siemens
 - Machine Learning and Image Processing — Nasscom Foundation (thingQubator)
 - EduSkills TECH CAMP on Google Android — supported by Google for Developers
-- Introduction to Docker and Kubernetes — thingQbator, Nasscom Foundation
+- Introduction to Docker and Kubernetes — thingQubator, Nasscom Foundation
 
 </details>
 
