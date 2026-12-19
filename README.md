@@ -30,8 +30,66 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
   <img src="assets/tech-ticker.svg" alt="Python, PyTorch, TensorFlow, OpenCV, FastAPI, React, Node.js, MongoDB, Docker, Git, Flutter, Firebase" width="100%">
 </p>
 
+**Languages**
 <p align="center">
-  <img src="assets/tech-stack.svg" alt="Tech board: languages, AI and machine learning, backend and data, frontend and mobile, tools and platforms, focus and exploring" width="100%">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/python.svg?color=FFD43B" width="40" alt="Python" title="Python">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/openjdk.svg?color=FFFFFF" width="40" alt="Java" title="Java">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/javascript.svg?color=F7DF1E" width="40" alt="JavaScript" title="JavaScript">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/c.svg?color=FFFFFF" width="40" alt="C" title="C">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/cplusplus.svg?color=FFFFFF" width="40" alt="C++" title="C++">&nbsp;
+  <code>SQL</code>
+</p>
+
+**AI / Machine Learning**
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/pytorch.svg?color=EE4C2C" width="40" alt="PyTorch" title="PyTorch">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/tensorflow.svg?color=FF6F00" width="40" alt="TensorFlow" title="TensorFlow">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/opencv.svg?color=1E88E5" width="40" alt="OpenCV" title="OpenCV">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/keras.svg?color=D00000" width="40" alt="Keras" title="Keras">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/scikitlearn.svg?color=F7931E" width="40" alt="scikit-learn" title="scikit-learn">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/numpy.svg?color=4D77CF" width="40" alt="NumPy" title="NumPy">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/pandas.svg?color=150458" width="40" alt="Pandas" title="Pandas">&nbsp;
+  <code>YOLOv11n</code>&nbsp;<code>EfficientNet-B0</code>&nbsp;<code>Matplotlib</code>
+</p>
+
+**Backend & Data**
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/fastapi.svg?color=009688" width="40" alt="FastAPI" title="FastAPI">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/nodedotjs.svg?color=339933" width="40" alt="Node.js" title="Node.js">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/express.svg?color=FFFFFF" width="40" alt="Express" title="Express">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/django.svg?color=44B78B" width="40" alt="Django" title="Django">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/springboot.svg?color=6DB33F" width="40" alt="Spring Boot" title="Spring Boot">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/mongodb.svg?color=47A248" width="40" alt="MongoDB" title="MongoDB">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/firebase.svg?color=FFCA28" width="40" alt="Firebase" title="Firebase">&nbsp;
+  <code>REST APIs</code>&nbsp;<code>Server-Sent Events</code>
+</p>
+
+**Frontend & Mobile**
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/react.svg?color=61DAFB" width="40" alt="React" title="React">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vite.svg?color=FFD028" width="40" alt="Vite" title="Vite">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/html5.svg?color=E34F26" width="40" alt="HTML" title="HTML">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/css3.svg?color=1572B6" width="40" alt="CSS" title="CSS">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/flutter.svg?color=47C5FB" width="40" alt="Flutter" title="Flutter">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/androidstudio.svg?color=3DDC84" width="40" alt="Android Studio" title="Android Studio">&nbsp;
+  <code>Konva.js</code>&nbsp;<code>Responsive UI</code>
+</p>
+
+**Tools & Platforms**
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/git.svg?color=F05032" width="40" alt="Git" title="Git">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/github.svg?color=FFFFFF" width="40" alt="GitHub" title="GitHub">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/docker.svg?color=2496ED" width="40" alt="Docker" title="Docker">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/postman.svg?color=FF6C37" width="40" alt="Postman" title="Postman">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/vercel.svg?color=FFFFFF" width="40" alt="Vercel" title="Vercel">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/huggingface.svg?color=FFD21E" width="40" alt="Hugging Face" title="Hugging Face">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/googleearthengine.svg?color=4285F4" width="40" alt="Google Earth Engine" title="Google Earth Engine">&nbsp;
+  <img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/streamlit.svg?color=FF4B4B" width="40" alt="Streamlit" title="Streamlit">
+</p>
+
+**Focus & Exploring**
+<p align="center">
+  <code>Computer vision</code>&nbsp;<code>Applied ML</code>&nbsp;<code>Full-stack web</code>&nbsp;<code>Voice interfaces</code>&nbsp;<code>Human-in-the-loop</code>&nbsp;<code>AI agents</code>&nbsp;<code>Backend engineering</code>&nbsp;<code>Model deployment</code>&nbsp;<code>LLM apps</code>
 </p>
 
 ## 04 / Featured projects
@@ -77,7 +135,7 @@ For software work I scope the feature, build the API and UI, test the flows and 
 - Data Science Master Virtual Internship — EduSkills, supported by Siemens
 - Machine Learning and Image Processing — Nasscom Foundation (thingQubator)
 - EduSkills TECH CAMP on Google Android — supported by Google for Developers
-- Introduction to Docker and Kubernetes — thingQbator, Nasscom Foundation
+- Introduction to Docker and Kubernetes — Nasscom Foundation
 
 </details>
 
