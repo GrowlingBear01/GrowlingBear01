@@ -58,6 +58,12 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 
 I start with the data, train and test the model, measure the result and ship it behind a usable interface. Each step gets a clear status: prototype, live demo or in progress.
 
+<p align="center">
+  <img src="assets/pipeline-software.svg" alt="Animated software pipeline: scope and design, implement, integrate and ship" width="100%">
+</p>
+
+For software work I scope the feature, build the API and UI, test the flows and ship behind a clean interface. Same rule: report what works, name the limits, label the status.
+
 ## 06 / Experience & education
 
 <p align="center">
