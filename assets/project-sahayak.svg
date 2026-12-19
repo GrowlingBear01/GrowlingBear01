@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="pt pd">
+<title id="pt">SahayakAI</title>
+<desc id="pd">SahayakAI: in progress project card with description and stack.</desc>
+<rect x="1" y="1" width="998" height="258" fill="#0E0E0C" stroke="#F2EEE2" stroke-width="2"/>
+<rect x="2" y="2" width="996" height="38" fill="#161613"/>
+<path d="M2 40H998" stroke="#F2EEE2" stroke-width="2"/>
+<rect x="16" y="16" width="10" height="10" fill="#FF5A1F"/>
+<rect x="34" y="16" width="10" height="10" fill="#D8FF3E"/>
+<rect x="52" y="16" width="10" height="10" fill="#2C4BFF"/>
+<text x="78" y="27" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#A9A494">sahayak.log</text>
+<text x="982" y="27" text-anchor="end" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="1.5" fill="#D8FF3E">EPOCH® / 2026</text>
+<rect x="20" y="48" width="960" height="204" fill="#1D1D18" stroke="#F2EEE2" stroke-width="2"/>
+<rect x="20" y="48" width="6" height="204" fill="#8CA0FF"/>
+<text x="48" y="82" font-family="Courier New, Courier, monospace" font-size="15" font-weight="700" letter-spacing="2" fill="#A9A494">03 / PROJECT</text>
+<rect x="822.2" y="64" width="129.8" height="28" fill="#0E0E0C" stroke="#8CA0FF" stroke-width="2"/>
+<circle cx="838.2" cy="78" r="4.5" fill="#8CA0FF"><animate attributeName="opacity" values="1;0.25;1" dur="1.6s" begin="0s" repeatCount="indefinite"/></circle>
+<text x="851.2" y="83" font-family="Courier New, Courier, monospace" font-size="13" font-weight="700" letter-spacing="0.8" fill="#8CA0FF">IN PROGRESS</text>
+<text x="48" y="128" font-family="Arial Black, Helvetica, sans-serif" font-size="30" font-weight="900" fill="#F2EEE2">SahayakAI</text>
+<text x="48" y="160" font-family="Courier New, Courier, monospace" font-size="19" font-weight="700" fill="#D9D4C6">Hindi + English voice assistant with Gemini task planning, validation</text>
+<text x="48" y="186" font-family="Courier New, Courier, monospace" font-size="19" font-weight="700" fill="#D9D4C6">and a human approval gate.</text>
+<path d="M48 204H952" stroke="#F2EEE2" stroke-opacity="0.2" stroke-width="1.5"/>
+<text x="48" y="234" font-family="Courier New, Courier, monospace" font-size="14" font-weight="700" letter-spacing="2" fill="#A9A494">STACK</text>
+<rect x="132.0" y="214" width="70.0" height="32" fill="#0E0E0C" stroke="#F2EEE2" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="143.0" y="236" font-family="Courier New, Courier, monospace" font-size="16" font-weight="700" fill="#F2EEE2">React</text>
+<rect x="210.0" y="214" width="89.2" height="32" fill="#0E0E0C" stroke="#F2EEE2" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="221.0" y="236" font-family="Courier New, Courier, monospace" font-size="16" font-weight="700" fill="#F2EEE2">FastAPI</text>
+<rect x="307.2" y="214" width="79.6" height="32" fill="#0E0E0C" stroke="#F2EEE2" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="318.2" y="236" font-family="Courier New, Courier, monospace" font-size="16" font-weight="700" fill="#F2EEE2">Gemini</text>
+<rect x="394.8" y="214" width="50.8" height="32" fill="#0E0E0C" stroke="#F2EEE2" stroke-opacity="0.4" stroke-width="1.5"/>
+<text x="405.8" y="236" font-family="Courier New, Courier, monospace" font-size="16" font-weight="700" fill="#F2EEE2">SSE</text>
+</svg>
