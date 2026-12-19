@@ -69,7 +69,7 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
   <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" title="React">&nbsp;
   <img src="https://cdn.simpleicons.org/vite/FFD028" width="40" alt="Vite" title="Vite">&nbsp;
   <img src="https://cdn.simpleicons.org/html5/E34F26" width="40" alt="HTML" title="HTML">&nbsp;
-  <img src="https://cdn.simpleicons.org/css3/1572B6" width="40" alt="CSS" title="CSS">&nbsp;
+  <img src="https://cdn.simpleicons.org/css" width="40" alt="CSS" title="CSS">&nbsp;
   <img src="https://cdn.simpleicons.org/flutter/47C5FB" width="40" alt="Flutter" title="Flutter">&nbsp;
   <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" width="40" alt="Android Studio" title="Android Studio">&nbsp;
   <code>Konva.js</code>&nbsp;<code>Responsive UI</code>
