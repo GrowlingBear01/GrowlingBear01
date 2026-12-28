@@ -1,13 +1,3 @@
-<div align="center">
-  <a href="https://nishant-portfolio-indol.vercel.app/">
-    <img src="assets/epoch-banner.svg" alt="Nishant Kumar — AI/ML and software developer. TRAIN. BUILD. SHIP." width="100%">
-  </a>
-</div>
-
-<p align="center">
-  <img src="assets/typing.svg" alt="$ role: AI/ML Developer, Computer Vision Engineer, Full-Stack Developer, Data Science Enthusiast, Open to Opportunities">
-</p>
-
 ## 01 / About me
 
 I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity University Madhya Pradesh, class of 2027. I turn ideas into working products — from computer vision systems for plant disease detection to full-stack web apps and voice assistants.
@@ -16,7 +6,7 @@ I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity U
 - **Exploring:** AI agents, backend engineering and model deployment.
 - **Working rule:** report measured accuracy, name the limits, label the status.
 - **Open to:** AI/ML, data and software engineering internships and full-time roles.
-- **Reach me:** on [LinkedIn](https://www.linkedin.com/in/nishant-singh-000065298/) or at [Nishant.k.singh50@gmail.com](mailto:Nishant.k.singh50@gmail.com).
+- **Reach me:** on [LinkedIn](https://www.linkedin.com/in/gaurav-kushwaha-9a12b025a/) or at [gaurav.kushwaha.dev@gmail.com](mailto:gaurav.kushwaha.dev@gmail.com).
 
 ## 02 / GitHub at a glance
 
@@ -138,12 +128,3 @@ For software work I scope the feature, build the API and UI, test the flows and 
 - Introduction to Docker and Kubernetes — thingQubator, Nasscom Foundation
 
 </details>
-
-## 07 / Connect
-
-<p align="center">
-  <a href="https://nishant-portfolio-indol.vercel.app/"><img src="assets/btn-portfolio.svg" width="190" height="52" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/nishant-singh-000065298/"><img src="assets/btn-linkedin.svg" width="190" height="52" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:Nishant.k.singh50@gmail.com"><img src="assets/btn-email.svg" width="190" height="52" alt="Email"></a>&nbsp;
-  <a href="https://nishant-portfolio-indol.vercel.app/resume.pdf"><img src="assets/btn-resume.svg" width="190" height="52" alt="Resume"></a>
-</p>
