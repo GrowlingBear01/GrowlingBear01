@@ -1,424 +1,160 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 270" width="1200" height="270" role="img" aria-label="GrowlingBear01 GitHub contributions: 219 in the last year">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 348" width="1200" height="348" role="img" aria-label="GrowlingBear01 output waveform: 219 commits, 25 repos, 9-day streak">
   <defs>
+    <clipPath id="wf-clip-dark"><rect width="1200" height="348"/></clipPath>
     <style>
       .disp { font-family: "Arial Black", "Impact", "Helvetica Neue", Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .dot-wave { animation: pulseWave 4.6s ease-in-out infinite; }
-      .pulse-red { animation: pulseR 2s ease-in-out infinite; }
-      @keyframes pulseWave {
-        0%, 100% { opacity: 0.78; }
-        50% { opacity: 1; }
+      .bar-live { transform-box: fill-box; transform-origin: bottom; animation: barPulse 3.6s ease-in-out infinite; }
+      .playhead { animation: scanHead 7s linear infinite; }
+      .pulse-red { animation: pRed 1.8s ease-in-out infinite; }
+      @keyframes barPulse {
+        0%, 100% { transform: scaleY(1); }
+        50% { transform: scaleY(0.84); }
       }
-      @keyframes pulseR { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-      @media (prefers-reduced-motion: reduce) { .dot-wave, .pulse-red { animation: none; } }
+      @keyframes scanHead {
+        0% { transform: translateX(48px); opacity: 0; }
+        5% { opacity: 1; }
+        95% { opacity: 1; }
+        100% { transform: translateX(1152px); opacity: 0; }
+      }
+      @keyframes pRed { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+      @media (prefers-reduced-motion: reduce) { .bar-live, .playhead, .pulse-red { animation: none; } }
     </style>
   </defs>
 
-  <rect width="1200" height="270" fill="#0A0A0A"/>
-  <line x1="0" y1="1" x2="1200" y2="1" stroke="#2A2825" stroke-width="1.5"/>
-  <line x1="0" y1="269" x2="1200" y2="269" stroke="#2A2825" stroke-width="1.5"/>
-  <rect x="0" y="0" width="6" height="270" fill="#E6392E"/>
+  <g clip-path="url(#wf-clip-dark)">
+    <rect width="1200" height="348" fill="#0A0A0A"/>
+    <rect x="0" y="0" width="6" height="348" fill="#E6392E"/>
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="#2A2825" stroke-width="1.5"/>
+    <line x1="0" y1="347" x2="1200" y2="347" stroke="#2A2825" stroke-width="1.5"/>
 
-  <!-- Header -->
-  <g transform="translate(74, 32)">
-    <circle class="pulse-red" cx="5" cy="-4" r="4.5" fill="#E6392E"/>
-    <text x="18" y="0" class="disp" font-size="14" font-weight="900" fill="#ECEAE4" letter-spacing="1.8">HALFTONE OUTPUT</text>
-    <text x="900" y="0" class="mono" font-size="10.5" font-weight="700" fill="#8C8982" letter-spacing="1">UPDATED 2026-12-29</text>
-  </g>
+    <g transform="translate(48, 30)">
+      <circle class="pulse-red" cx="5" cy="-4" r="4.5" fill="#E6392E"/>
+      <text x="18" y="0" class="disp" font-size="13" font-weight="900" fill="#ECEAE4" letter-spacing="1.8">OUTPUT WAVEFORM</text>
+      <text x="1104" y="0" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#8C8982" letter-spacing="1">LAST 90 DAYS  /  2026-10-01 → 2026-12-29</text>
+    </g>
 
-  <text x="80" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">DEC</text>
-  <text x="180" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">FEB</text>
-  <text x="260" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">MAR</text>
-  <text x="360" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">APR</text>
-  <text x="440" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">MAY</text>
-  <text x="540" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">JUN</text>
-  <text x="620" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">JUL</text>
-  <text x="700" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">AUG</text>
-  <text x="800" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">SEP</text>
-  <text x="880" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">OCT</text>
-  <text x="960" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">NOV</text>
-  <text x="1060" y="60" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#8C8982">DEC</text>
-  <circle class="dot-bg" cx="80" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.00s"><title>2025-12-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="80" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.04s"><title>2025-12-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="80" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.08s"><title>2025-12-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="80" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.12s"><title>2025-12-31: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="80" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.16s"><title>2026-01-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="80" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.20s"><title>2026-01-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="80" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.24s"><title>2026-01-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="100" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.06s"><title>2026-01-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="100" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.10s"><title>2026-01-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="100" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.14s"><title>2026-01-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="100" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.17s"><title>2026-01-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="100" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.21s"><title>2026-01-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="100" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.26s"><title>2026-01-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="100" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.29s"><title>2026-01-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="120" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.11s"><title>2026-01-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="120" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.15s"><title>2026-01-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="120" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.19s"><title>2026-01-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="120" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.23s"><title>2026-01-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="120" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.27s"><title>2026-01-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="120" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.31s"><title>2026-01-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="120" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.35s"><title>2026-01-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="140" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.17s"><title>2026-01-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="140" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.21s"><title>2026-01-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="140" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.24s"><title>2026-01-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="140" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.29s"><title>2026-01-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="140" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.33s"><title>2026-01-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="140" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.36s"><title>2026-01-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="140" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.41s"><title>2026-01-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="160" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.22s"><title>2026-01-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="160" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.26s"><title>2026-01-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="160" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.30s"><title>2026-01-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="160" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.34s"><title>2026-01-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="160" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.38s"><title>2026-01-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="160" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.42s"><title>2026-01-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="160" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.46s"><title>2026-01-31: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="180" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.28s"><title>2026-02-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="180" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.32s"><title>2026-02-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="180" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.36s"><title>2026-02-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="180" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.40s"><title>2026-02-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="180" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.44s"><title>2026-02-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="180" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.48s"><title>2026-02-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="180" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.52s"><title>2026-02-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="200" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.33s"><title>2026-02-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="200" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.37s"><title>2026-02-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="200" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.41s"><title>2026-02-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="200" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.45s"><title>2026-02-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="200" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.49s"><title>2026-02-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="200" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.53s"><title>2026-02-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="200" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.57s"><title>2026-02-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="220" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.39s"><title>2026-02-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="220" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.42s"><title>2026-02-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="220" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.47s"><title>2026-02-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="220" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.51s"><title>2026-02-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="220" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.55s"><title>2026-02-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="220" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.58s"><title>2026-02-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="220" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.63s"><title>2026-02-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="240" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.44s"><title>2026-02-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="240" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.48s"><title>2026-02-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="240" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.52s"><title>2026-02-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="240" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.56s"><title>2026-02-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="240" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.60s"><title>2026-02-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="240" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.64s"><title>2026-02-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="240" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.68s"><title>2026-02-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="260" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.49s"><title>2026-03-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="260" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.54s"><title>2026-03-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="260" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.57s"><title>2026-03-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="260" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.61s"><title>2026-03-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="260" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.66s"><title>2026-03-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="260" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.70s"><title>2026-03-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="260" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.73s"><title>2026-03-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="280" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.55s"><title>2026-03-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="280" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.59s"><title>2026-03-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="280" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.63s"><title>2026-03-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="280" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.67s"><title>2026-03-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="280" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.71s"><title>2026-03-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="280" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.75s"><title>2026-03-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="280" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.79s"><title>2026-03-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="300" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.60s"><title>2026-03-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="300" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.65s"><title>2026-03-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="300" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.68s"><title>2026-03-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="300" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.72s"><title>2026-03-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="300" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.77s"><title>2026-03-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="300" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.80s"><title>2026-03-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="300" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.84s"><title>2026-03-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="320" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.66s"><title>2026-03-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="320" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.70s"><title>2026-03-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="320" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.74s"><title>2026-03-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="320" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.78s"><title>2026-03-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="320" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.82s"><title>2026-03-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="320" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.86s"><title>2026-03-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="320" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.90s"><title>2026-03-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="340" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.71s"><title>2026-03-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="340" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.76s"><title>2026-03-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="340" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.79s"><title>2026-03-31: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="340" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.83s"><title>2026-04-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="340" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.88s"><title>2026-04-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="340" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.92s"><title>2026-04-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="340" cy="202" r="2.6" fill="#22201E" style="animation-delay:0.95s"><title>2026-04-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="360" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.77s"><title>2026-04-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="360" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.81s"><title>2026-04-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="360" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.85s"><title>2026-04-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="360" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.89s"><title>2026-04-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="360" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.93s"><title>2026-04-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="360" cy="182" r="2.6" fill="#22201E" style="animation-delay:0.97s"><title>2026-04-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="360" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.01s"><title>2026-04-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="380" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.82s"><title>2026-04-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="380" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.86s"><title>2026-04-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="380" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.90s"><title>2026-04-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="380" cy="142" r="2.6" fill="#22201E" style="animation-delay:0.94s"><title>2026-04-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="380" cy="162" r="2.6" fill="#22201E" style="animation-delay:0.98s"><title>2026-04-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="380" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.02s"><title>2026-04-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="380" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.06s"><title>2026-04-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="400" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.88s"><title>2026-04-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="400" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.92s"><title>2026-04-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="400" cy="122" r="2.6" fill="#22201E" style="animation-delay:0.96s"><title>2026-04-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="400" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.00s"><title>2026-04-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="400" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.04s"><title>2026-04-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="400" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.08s"><title>2026-04-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="400" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.12s"><title>2026-04-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="420" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.94s"><title>2026-04-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="420" cy="102" r="2.6" fill="#22201E" style="animation-delay:0.98s"><title>2026-04-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="420" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.02s"><title>2026-04-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="420" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.06s"><title>2026-04-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="420" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.09s"><title>2026-04-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="420" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.14s"><title>2026-05-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="420" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.18s"><title>2026-05-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="440" cy="82" r="2.6" fill="#22201E" style="animation-delay:0.99s"><title>2026-05-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="440" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.03s"><title>2026-05-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="440" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.07s"><title>2026-05-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="440" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.11s"><title>2026-05-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="440" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.15s"><title>2026-05-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="440" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.19s"><title>2026-05-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="440" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.23s"><title>2026-05-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="460" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.04s"><title>2026-05-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="460" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.08s"><title>2026-05-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="460" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.13s"><title>2026-05-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="460" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.17s"><title>2026-05-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="460" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.20s"><title>2026-05-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="460" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.24s"><title>2026-05-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="460" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.28s"><title>2026-05-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="480" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.10s"><title>2026-05-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="480" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.14s"><title>2026-05-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="480" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.18s"><title>2026-05-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="480" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.22s"><title>2026-05-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="480" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.26s"><title>2026-05-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="480" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.30s"><title>2026-05-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="480" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.34s"><title>2026-05-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="500" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.16s"><title>2026-05-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="500" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.20s"><title>2026-05-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="500" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.24s"><title>2026-05-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="500" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.27s"><title>2026-05-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="500" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.31s"><title>2026-05-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="500" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.35s"><title>2026-05-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="500" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.40s"><title>2026-05-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="520" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.21s"><title>2026-05-31: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="520" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.25s"><title>2026-06-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="520" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.29s"><title>2026-06-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="520" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.33s"><title>2026-06-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="520" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.37s"><title>2026-06-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="520" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.41s"><title>2026-06-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="520" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.45s"><title>2026-06-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="540" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.26s"><title>2026-06-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="540" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.30s"><title>2026-06-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="540" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.34s"><title>2026-06-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="540" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.38s"><title>2026-06-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="540" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.42s"><title>2026-06-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="540" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.46s"><title>2026-06-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="540" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.50s"><title>2026-06-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="560" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.32s"><title>2026-06-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="560" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.36s"><title>2026-06-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="560" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.40s"><title>2026-06-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="560" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.44s"><title>2026-06-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="560" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.48s"><title>2026-06-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="560" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.52s"><title>2026-06-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="560" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.56s"><title>2026-06-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="580" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.38s"><title>2026-06-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="580" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.42s"><title>2026-06-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="580" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.46s"><title>2026-06-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="580" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.50s"><title>2026-06-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="580" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.53s"><title>2026-06-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="580" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.57s"><title>2026-06-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="580" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.61s"><title>2026-06-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="600" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.43s"><title>2026-06-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="600" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.47s"><title>2026-06-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="600" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.51s"><title>2026-06-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="600" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.55s"><title>2026-07-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="600" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.59s"><title>2026-07-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="600" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.63s"><title>2026-07-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="600" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.67s"><title>2026-07-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="620" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.49s"><title>2026-07-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="620" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.53s"><title>2026-07-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="620" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.57s"><title>2026-07-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="620" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.60s"><title>2026-07-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="620" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.65s"><title>2026-07-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="620" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.69s"><title>2026-07-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="620" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.73s"><title>2026-07-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="640" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.54s"><title>2026-07-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="640" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.58s"><title>2026-07-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="640" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.62s"><title>2026-07-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="640" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.66s"><title>2026-07-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="640" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.70s"><title>2026-07-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="640" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.74s"><title>2026-07-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="640" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.78s"><title>2026-07-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="660" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.59s"><title>2026-07-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="660" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.64s"><title>2026-07-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="660" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.68s"><title>2026-07-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="660" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.71s"><title>2026-07-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="660" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.75s"><title>2026-07-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="660" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.79s"><title>2026-07-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="660" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.83s"><title>2026-07-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="680" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.65s"><title>2026-07-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="680" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.69s"><title>2026-07-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="680" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.73s"><title>2026-07-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="680" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.77s"><title>2026-07-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="680" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.81s"><title>2026-07-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="680" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.85s"><title>2026-07-31: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="680" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.89s"><title>2026-08-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="700" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.71s"><title>2026-08-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="700" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.75s"><title>2026-08-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="700" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.79s"><title>2026-08-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="700" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.83s"><title>2026-08-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="700" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.86s"><title>2026-08-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="700" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.91s"><title>2026-08-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="700" cy="202" r="2.6" fill="#22201E" style="animation-delay:1.95s"><title>2026-08-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="720" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.76s"><title>2026-08-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="720" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.80s"><title>2026-08-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="720" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.84s"><title>2026-08-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="720" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.88s"><title>2026-08-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="720" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.92s"><title>2026-08-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="720" cy="182" r="2.6" fill="#22201E" style="animation-delay:1.96s"><title>2026-08-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="720" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.00s"><title>2026-08-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="740" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.81s"><title>2026-08-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="740" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.85s"><title>2026-08-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="740" cy="122" r="2.6" fill="#22201E" style="animation-delay:1.90s"><title>2026-08-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="740" cy="142" r="2.6" fill="#22201E" style="animation-delay:1.94s"><title>2026-08-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="740" cy="162" r="2.6" fill="#22201E" style="animation-delay:1.97s"><title>2026-08-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="740" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.02s"><title>2026-08-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="740" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.05s"><title>2026-08-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="760" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.87s"><title>2026-08-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="760" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.91s"><title>2026-08-24: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="760" cy="122" r="4.4" fill="#6B2420" style="animation-delay:1.95s"><title>2026-08-25: 1 contribution</title></circle>
-  <circle class="dot-wave" cx="760" cy="142" r="4.4" fill="#6B2420" style="animation-delay:1.99s"><title>2026-08-26: 4 contributions</title></circle>
-  <circle class="dot-wave" cx="760" cy="162" r="4.4" fill="#6B2420" style="animation-delay:2.03s"><title>2026-08-27: 1 contribution</title></circle>
-  <circle class="dot-bg" cx="760" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.07s"><title>2026-08-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="760" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.11s"><title>2026-08-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="780" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.93s"><title>2026-08-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="780" cy="102" r="2.6" fill="#22201E" style="animation-delay:1.97s"><title>2026-08-31: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="780" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.00s"><title>2026-09-01: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="780" cy="142" r="4.4" fill="#6B2420" style="animation-delay:2.04s"><title>2026-09-02: 1 contribution</title></circle>
-  <circle class="dot-bg" cx="780" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.08s"><title>2026-09-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="780" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.13s"><title>2026-09-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="780" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.17s"><title>2026-09-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="800" cy="82" r="2.6" fill="#22201E" style="animation-delay:1.98s"><title>2026-09-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="800" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.02s"><title>2026-09-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="800" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.06s"><title>2026-09-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="800" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.10s"><title>2026-09-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="800" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.14s"><title>2026-09-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="800" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.18s"><title>2026-09-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="800" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.22s"><title>2026-09-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="820" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.04s"><title>2026-09-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="820" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.08s"><title>2026-09-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="820" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.12s"><title>2026-09-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="820" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.16s"><title>2026-09-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="820" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.20s"><title>2026-09-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="820" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.24s"><title>2026-09-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="820" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.28s"><title>2026-09-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="840" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.09s"><title>2026-09-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="840" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.13s"><title>2026-09-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="840" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.17s"><title>2026-09-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="840" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.21s"><title>2026-09-23: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="840" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.25s"><title>2026-09-24: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="840" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.29s"><title>2026-09-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="840" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.33s"><title>2026-09-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="860" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.15s"><title>2026-09-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="860" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.19s"><title>2026-09-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="860" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.23s"><title>2026-09-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="860" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.27s"><title>2026-09-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="860" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.31s"><title>2026-10-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="860" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.35s"><title>2026-10-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="860" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.38s"><title>2026-10-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="880" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.20s"><title>2026-10-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="880" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.24s"><title>2026-10-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="880" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.28s"><title>2026-10-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="880" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.32s"><title>2026-10-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="880" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.36s"><title>2026-10-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="880" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.40s"><title>2026-10-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="880" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.44s"><title>2026-10-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="900" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.25s"><title>2026-10-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="900" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.29s"><title>2026-10-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="900" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.33s"><title>2026-10-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="900" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.38s"><title>2026-10-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="900" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.42s"><title>2026-10-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="900" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.46s"><title>2026-10-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="900" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.50s"><title>2026-10-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="920" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.31s"><title>2026-10-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="920" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.35s"><title>2026-10-19: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="920" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.39s"><title>2026-10-20: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="920" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.43s"><title>2026-10-21: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="920" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.47s"><title>2026-10-22: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="920" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.51s"><title>2026-10-23: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="920" cy="202" r="8.2" fill="#F5F2EB" style="animation-delay:2.55s"><title>2026-10-24: 18 contributions</title></circle>
-  <circle class="dot-wave" cx="940" cy="82" r="5.8" fill="#A82B24" style="animation-delay:2.37s"><title>2026-10-25: 7 contributions</title></circle>
-  <circle class="dot-bg" cx="940" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.41s"><title>2026-10-26: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="940" cy="122" r="4.4" fill="#6B2420" style="animation-delay:2.45s"><title>2026-10-27: 1 contribution</title></circle>
-  <circle class="dot-wave" cx="940" cy="142" r="4.4" fill="#6B2420" style="animation-delay:2.49s"><title>2026-10-28: 2 contributions</title></circle>
-  <circle class="dot-wave" cx="940" cy="162" r="4.4" fill="#6B2420" style="animation-delay:2.53s"><title>2026-10-29: 4 contributions</title></circle>
-  <circle class="dot-bg" cx="940" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.57s"><title>2026-10-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="940" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.61s"><title>2026-10-31: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="960" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.42s"><title>2026-11-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="960" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.46s"><title>2026-11-02: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="960" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.50s"><title>2026-11-03: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="960" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.54s"><title>2026-11-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="960" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.58s"><title>2026-11-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="960" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.62s"><title>2026-11-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="960" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.66s"><title>2026-11-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="980" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.48s"><title>2026-11-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="980" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.52s"><title>2026-11-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="980" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.56s"><title>2026-11-10: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="980" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.60s"><title>2026-11-11: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="980" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.64s"><title>2026-11-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="980" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.68s"><title>2026-11-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="980" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.71s"><title>2026-11-14: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1000" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.53s"><title>2026-11-15: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1000" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.57s"><title>2026-11-16: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1000" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.61s"><title>2026-11-17: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1000" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.65s"><title>2026-11-18: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1000" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.69s"><title>2026-11-19: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="1000" cy="182" r="4.4" fill="#6B2420" style="animation-delay:2.73s"><title>2026-11-20: 3 contributions</title></circle>
-  <circle class="dot-bg" cx="1000" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.77s"><title>2026-11-21: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="1020" cy="82" r="4.4" fill="#6B2420" style="animation-delay:2.58s"><title>2026-11-22: 3 contributions</title></circle>
-  <circle class="dot-wave" cx="1020" cy="102" r="4.4" fill="#6B2420" style="animation-delay:2.63s"><title>2026-11-23: 2 contributions</title></circle>
-  <circle class="dot-wave" cx="1020" cy="122" r="4.4" fill="#6B2420" style="animation-delay:2.67s"><title>2026-11-24: 2 contributions</title></circle>
-  <circle class="dot-bg" cx="1020" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.71s"><title>2026-11-25: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1020" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.75s"><title>2026-11-26: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1020" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.79s"><title>2026-11-27: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1020" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.83s"><title>2026-11-28: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1040" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.64s"><title>2026-11-29: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1040" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.68s"><title>2026-11-30: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1040" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.72s"><title>2026-12-01: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1040" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.76s"><title>2026-12-02: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="1040" cy="162" r="4.4" fill="#6B2420" style="animation-delay:2.80s"><title>2026-12-03: 1 contribution</title></circle>
-  <circle class="dot-bg" cx="1040" cy="182" r="2.6" fill="#22201E" style="animation-delay:2.84s"><title>2026-12-04: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1040" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.88s"><title>2026-12-05: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1060" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.69s"><title>2026-12-06: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1060" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.73s"><title>2026-12-07: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1060" cy="122" r="2.6" fill="#22201E" style="animation-delay:2.77s"><title>2026-12-08: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1060" cy="142" r="2.6" fill="#22201E" style="animation-delay:2.81s"><title>2026-12-09: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1060" cy="162" r="2.6" fill="#22201E" style="animation-delay:2.85s"><title>2026-12-10: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="1060" cy="182" r="4.4" fill="#6B2420" style="animation-delay:2.90s"><title>2026-12-11: 3 contributions</title></circle>
-  <circle class="dot-bg" cx="1060" cy="202" r="2.6" fill="#22201E" style="animation-delay:2.93s"><title>2026-12-12: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1080" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.75s"><title>2026-12-13: 0 contributions</title></circle>
-  <circle class="dot-bg" cx="1080" cy="102" r="2.6" fill="#22201E" style="animation-delay:2.79s"><title>2026-12-14: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="1080" cy="122" r="4.4" fill="#6B2420" style="animation-delay:2.83s"><title>2026-12-15: 2 contributions</title></circle>
-  <circle class="dot-wave" cx="1080" cy="142" r="4.4" fill="#6B2420" style="animation-delay:2.87s"><title>2026-12-16: 2 contributions</title></circle>
-  <circle class="dot-wave" cx="1080" cy="162" r="5.8" fill="#A82B24" style="animation-delay:2.91s"><title>2026-12-17: 5 contributions</title></circle>
-  <circle class="dot-wave" cx="1080" cy="182" r="4.4" fill="#6B2420" style="animation-delay:2.95s"><title>2026-12-18: 3 contributions</title></circle>
-  <circle class="dot-wave" cx="1080" cy="202" r="8.2" fill="#F5F2EB" style="animation-delay:2.99s"><title>2026-12-19: 42 contributions</title></circle>
-  <circle class="dot-bg" cx="1100" cy="82" r="2.6" fill="#22201E" style="animation-delay:2.81s"><title>2026-12-20: 0 contributions</title></circle>
-  <circle class="dot-wave" cx="1100" cy="102" r="8.2" fill="#F5F2EB" style="animation-delay:2.85s"><title>2026-12-21: 29 contributions</title></circle>
-  <circle class="dot-wave" cx="1100" cy="122" r="8.2" fill="#F5F2EB" style="animation-delay:2.89s"><title>2026-12-22: 19 contributions</title></circle>
-  <circle class="dot-wave" cx="1100" cy="142" r="7.2" fill="#E6392E" style="animation-delay:2.93s"><title>2026-12-23: 12 contributions</title></circle>
-  <circle class="dot-wave" cx="1100" cy="162" r="5.8" fill="#A82B24" style="animation-delay:2.97s"><title>2026-12-24: 7 contributions</title></circle>
-  <circle class="dot-wave" cx="1100" cy="182" r="7.2" fill="#E6392E" style="animation-delay:3.01s"><title>2026-12-25: 10 contributions</title></circle>
-  <circle class="dot-wave" cx="1100" cy="202" r="7.2" fill="#E6392E" style="animation-delay:3.04s"><title>2026-12-26: 13 contributions</title></circle>
-  <circle class="dot-wave" cx="1120" cy="82" r="7.2" fill="#E6392E" style="animation-delay:2.86s"><title>2026-12-27: 12 contributions</title></circle>
-  <circle class="dot-wave" cx="1120" cy="102" r="4.4" fill="#6B2420" style="animation-delay:2.90s"><title>2026-12-28: 4 contributions</title></circle>
-  <circle class="dot-wave" cx="1120" cy="122" r="5.8" fill="#A82B24" style="animation-delay:2.94s"><title>2026-12-29: 6 contributions</title></circle>
+    <g transform="translate(48, 120)">
+      <text x="0" y="0" class="disp" font-size="64" font-weight="900" fill="#ECEAE4" letter-spacing="-2">219</text>
+      <text x="2" y="20" class="mono" font-size="10.5" font-weight="800" fill="#8C8982" letter-spacing="1.4">COMMITS (12M)</text>
 
-  <!-- Footer stats -->
-  <line x1="74" y1="224" x2="1128" y2="224" stroke="#2A2825" stroke-width="1"/>
-  <g transform="translate(74, 248)" class="mono" font-size="11.5">
-    <text x="0" y="0" fill="#8C8982">
-      <tspan fill="#ECEAE4" font-weight="800">219</tspan> COMMITS
-      <tspan fill="#E6392E">  ●  </tspan>
-      <tspan fill="#ECEAE4" font-weight="800">25</tspan> REPOS
-      <tspan fill="#E6392E">  ●  </tspan>
-      <tspan fill="#ECEAE4" font-weight="800">9D</tspan> STREAK
-      <tspan fill="#E6392E">  ●  </tspan>
-      <tspan fill="#ECEAE4" font-weight="800">9D</tspan> BEST
-      <tspan fill="#E6392E">  ●  </tspan>
-      PEAK <tspan fill="#E6392E" font-weight="800">42</tspan> (2026-12-19)
-    </text>
+      <line x1="255" y1="-54" x2="255" y2="24" stroke="#2A2825" stroke-width="1.5"/>
+      <text x="290" y="0" class="disp" font-size="64" font-weight="900" fill="#ECEAE4" letter-spacing="-2">25</text>
+      <text x="292" y="20" class="mono" font-size="10.5" font-weight="800" fill="#8C8982" letter-spacing="1.4">PUBLIC REPOS</text>
+
+      <line x1="535" y1="-54" x2="535" y2="24" stroke="#2A2825" stroke-width="1.5"/>
+      <text x="570" y="0" class="disp" font-size="64" font-weight="900" fill="#E6392E" letter-spacing="-2">9D</text>
+      <text x="572" y="20" class="mono" font-size="10.5" font-weight="800" fill="#8C8982" letter-spacing="1.4">ACTIVE STREAK</text>
+
+      <line x1="815" y1="-54" x2="815" y2="24" stroke="#2A2825" stroke-width="1.5"/>
+      <text x="850" y="0" class="disp" font-size="64" font-weight="900" fill="#ECEAE4" letter-spacing="-2">42</text>
+      <text x="852" y="20" class="mono" font-size="10.5" font-weight="800" fill="#E6392E" letter-spacing="1.4">PEAK DAY (2026-12-19)</text>
+    </g>
+
+    <line x1="48" y1="158" x2="1152" y2="158" stroke="#2A2825" stroke-width="1"/>
+
+    <rect class="bar-idle" x="48.0" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.00s"><title>2026-10-01: 0 commits</title></rect>
+    <rect class="bar-idle" x="60.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.04s"><title>2026-10-02: 0 commits</title></rect>
+    <rect class="bar-idle" x="72.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.07s"><title>2026-10-03: 0 commits</title></rect>
+    <rect class="bar-idle" x="84.8" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.11s"><title>2026-10-04: 0 commits</title></rect>
+    <rect class="bar-idle" x="97.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.14s"><title>2026-10-05: 0 commits</title></rect>
+    <rect class="bar-idle" x="109.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.18s"><title>2026-10-06: 0 commits</title></rect>
+    <rect class="bar-idle" x="121.6" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.21s"><title>2026-10-07: 0 commits</title></rect>
+    <rect class="bar-idle" x="133.9" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.25s"><title>2026-10-08: 0 commits</title></rect>
+    <rect class="bar-idle" x="146.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.28s"><title>2026-10-09: 0 commits</title></rect>
+    <rect class="bar-idle" x="158.4" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.32s"><title>2026-10-10: 0 commits</title></rect>
+    <rect class="bar-idle" x="170.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.35s"><title>2026-10-11: 0 commits</title></rect>
+    <rect class="bar-idle" x="182.9" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.39s"><title>2026-10-12: 0 commits</title></rect>
+    <rect class="bar-idle" x="195.2" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.42s"><title>2026-10-13: 0 commits</title></rect>
+    <rect class="bar-idle" x="207.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.46s"><title>2026-10-14: 0 commits</title></rect>
+    <rect class="bar-idle" x="219.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.49s"><title>2026-10-15: 0 commits</title></rect>
+    <rect class="bar-idle" x="232.0" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.53s"><title>2026-10-16: 0 commits</title></rect>
+    <rect class="bar-idle" x="244.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.56s"><title>2026-10-17: 0 commits</title></rect>
+    <rect class="bar-idle" x="256.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.60s"><title>2026-10-18: 0 commits</title></rect>
+    <rect class="bar-idle" x="268.8" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.63s"><title>2026-10-19: 0 commits</title></rect>
+    <rect class="bar-idle" x="281.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.67s"><title>2026-10-20: 0 commits</title></rect>
+    <rect class="bar-idle" x="293.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.70s"><title>2026-10-21: 0 commits</title></rect>
+    <rect class="bar-idle" x="305.6" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.74s"><title>2026-10-22: 0 commits</title></rect>
+    <rect class="bar-idle" x="317.9" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.77s"><title>2026-10-23: 0 commits</title></rect>
+    <rect class="bar-live" x="330.1" y="214" width="8" height="80" fill="#E6392E" style="animation-delay:0.81s"><title>2026-10-24: 18 commits</title></rect>
+    <rect class="bar-live" x="342.4" y="244" width="8" height="50" fill="#ECEAE4" style="animation-delay:0.84s"><title>2026-10-25: 7 commits</title></rect>
+    <rect class="bar-idle" x="354.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:0.88s"><title>2026-10-26: 0 commits</title></rect>
+    <rect class="bar-live" x="366.9" y="275" width="8" height="19" fill="#ECEAE4" style="animation-delay:0.91s"><title>2026-10-27: 1 commit</title></rect>
+    <rect class="bar-live" x="379.2" y="267" width="8" height="27" fill="#ECEAE4" style="animation-delay:0.95s"><title>2026-10-28: 2 commits</title></rect>
+    <rect class="bar-live" x="391.5" y="256" width="8" height="38" fill="#ECEAE4" style="animation-delay:0.98s"><title>2026-10-29: 4 commits</title></rect>
+    <rect class="bar-idle" x="403.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.02s"><title>2026-10-30: 0 commits</title></rect>
+    <rect class="bar-idle" x="416.0" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.05s"><title>2026-10-31: 0 commits</title></rect>
+    <rect class="bar-idle" x="428.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.09s"><title>2026-11-01: 0 commits</title></rect>
+    <rect class="bar-idle" x="440.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.12s"><title>2026-11-02: 0 commits</title></rect>
+    <rect class="bar-idle" x="452.8" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.16s"><title>2026-11-03: 0 commits</title></rect>
+    <rect class="bar-idle" x="465.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.19s"><title>2026-11-04: 0 commits</title></rect>
+    <rect class="bar-idle" x="477.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.23s"><title>2026-11-05: 0 commits</title></rect>
+    <rect class="bar-idle" x="489.6" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.26s"><title>2026-11-06: 0 commits</title></rect>
+    <rect class="bar-idle" x="501.9" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.30s"><title>2026-11-07: 0 commits</title></rect>
+    <rect class="bar-idle" x="514.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.33s"><title>2026-11-08: 0 commits</title></rect>
+    <rect class="bar-idle" x="526.4" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.37s"><title>2026-11-09: 0 commits</title></rect>
+    <rect class="bar-idle" x="538.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.40s"><title>2026-11-10: 0 commits</title></rect>
+    <rect class="bar-idle" x="550.9" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.44s"><title>2026-11-11: 0 commits</title></rect>
+    <rect class="bar-idle" x="563.2" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.47s"><title>2026-11-12: 0 commits</title></rect>
+    <rect class="bar-idle" x="575.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.51s"><title>2026-11-13: 0 commits</title></rect>
+    <rect class="bar-idle" x="587.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.54s"><title>2026-11-14: 0 commits</title></rect>
+    <rect class="bar-idle" x="600.0" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.58s"><title>2026-11-15: 0 commits</title></rect>
+    <rect class="bar-idle" x="612.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.61s"><title>2026-11-16: 0 commits</title></rect>
+    <rect class="bar-idle" x="624.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.65s"><title>2026-11-17: 0 commits</title></rect>
+    <rect class="bar-idle" x="636.8" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.68s"><title>2026-11-18: 0 commits</title></rect>
+    <rect class="bar-idle" x="649.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.72s"><title>2026-11-19: 0 commits</title></rect>
+    <rect class="bar-live" x="661.3" y="261" width="8" height="33" fill="#ECEAE4" style="animation-delay:1.75s"><title>2026-11-20: 3 commits</title></rect>
+    <rect class="bar-idle" x="673.6" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.79s"><title>2026-11-21: 0 commits</title></rect>
+    <rect class="bar-live" x="685.9" y="261" width="8" height="33" fill="#ECEAE4" style="animation-delay:1.82s"><title>2026-11-22: 3 commits</title></rect>
+    <rect class="bar-live" x="698.1" y="267" width="8" height="27" fill="#ECEAE4" style="animation-delay:1.86s"><title>2026-11-23: 2 commits</title></rect>
+    <rect class="bar-live" x="710.4" y="267" width="8" height="27" fill="#ECEAE4" style="animation-delay:1.89s"><title>2026-11-24: 2 commits</title></rect>
+    <rect class="bar-idle" x="722.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.93s"><title>2026-11-25: 0 commits</title></rect>
+    <rect class="bar-idle" x="734.9" y="289" width="8" height="5" fill="#22201E" style="animation-delay:1.96s"><title>2026-11-26: 0 commits</title></rect>
+    <rect class="bar-idle" x="747.2" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.00s"><title>2026-11-27: 0 commits</title></rect>
+    <rect class="bar-idle" x="759.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.03s"><title>2026-11-28: 0 commits</title></rect>
+    <rect class="bar-idle" x="771.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.07s"><title>2026-11-29: 0 commits</title></rect>
+    <rect class="bar-idle" x="784.0" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.10s"><title>2026-11-30: 0 commits</title></rect>
+    <rect class="bar-idle" x="796.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.14s"><title>2026-12-01: 0 commits</title></rect>
+    <rect class="bar-idle" x="808.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.17s"><title>2026-12-02: 0 commits</title></rect>
+    <rect class="bar-live" x="820.8" y="275" width="8" height="19" fill="#ECEAE4" style="animation-delay:2.21s"><title>2026-12-03: 1 commit</title></rect>
+    <rect class="bar-idle" x="833.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.24s"><title>2026-12-04: 0 commits</title></rect>
+    <rect class="bar-idle" x="845.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.28s"><title>2026-12-05: 0 commits</title></rect>
+    <rect class="bar-idle" x="857.6" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.31s"><title>2026-12-06: 0 commits</title></rect>
+    <rect class="bar-idle" x="869.9" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.35s"><title>2026-12-07: 0 commits</title></rect>
+    <rect class="bar-idle" x="882.1" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.38s"><title>2026-12-08: 0 commits</title></rect>
+    <rect class="bar-idle" x="894.4" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.42s"><title>2026-12-09: 0 commits</title></rect>
+    <rect class="bar-idle" x="906.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.45s"><title>2026-12-10: 0 commits</title></rect>
+    <rect class="bar-live" x="918.9" y="261" width="8" height="33" fill="#ECEAE4" style="animation-delay:2.49s"><title>2026-12-11: 3 commits</title></rect>
+    <rect class="bar-idle" x="931.2" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.52s"><title>2026-12-12: 0 commits</title></rect>
+    <rect class="bar-idle" x="943.5" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.56s"><title>2026-12-13: 0 commits</title></rect>
+    <rect class="bar-idle" x="955.7" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.59s"><title>2026-12-14: 0 commits</title></rect>
+    <rect class="bar-live" x="968.0" y="267" width="8" height="27" fill="#ECEAE4" style="animation-delay:2.63s"><title>2026-12-15: 2 commits</title></rect>
+    <rect class="bar-live" x="980.3" y="267" width="8" height="27" fill="#ECEAE4" style="animation-delay:2.66s"><title>2026-12-16: 2 commits</title></rect>
+    <rect class="bar-live" x="992.5" y="252" width="8" height="42" fill="#ECEAE4" style="animation-delay:2.70s"><title>2026-12-17: 5 commits</title></rect>
+    <rect class="bar-live" x="1004.8" y="261" width="8" height="33" fill="#ECEAE4" style="animation-delay:2.73s"><title>2026-12-18: 3 commits</title></rect>
+    <rect class="bar-live" x="1017.1" y="172" width="8" height="122" fill="#E6392E" style="animation-delay:2.77s"><title>2026-12-19: 42 commits</title></rect>
+    <rect class="bar-idle" x="1029.3" y="289" width="8" height="5" fill="#22201E" style="animation-delay:2.80s"><title>2026-12-20: 0 commits</title></rect>
+    <rect class="bar-live" x="1041.6" y="193" width="8" height="101" fill="#E6392E" style="animation-delay:2.84s"><title>2026-12-21: 29 commits</title></rect>
+    <rect class="bar-live" x="1053.9" y="212" width="8" height="82" fill="#E6392E" style="animation-delay:2.87s"><title>2026-12-22: 19 commits</title></rect>
+    <rect class="bar-live" x="1066.1" y="229" width="8" height="65" fill="#E6392E" style="animation-delay:2.91s"><title>2026-12-23: 12 commits</title></rect>
+    <rect class="bar-live" x="1078.4" y="244" width="8" height="50" fill="#ECEAE4" style="animation-delay:2.94s"><title>2026-12-24: 7 commits</title></rect>
+    <rect class="bar-live" x="1090.7" y="234" width="8" height="60" fill="#E6392E" style="animation-delay:2.98s"><title>2026-12-25: 10 commits</title></rect>
+    <rect class="bar-live" x="1102.9" y="226" width="8" height="68" fill="#E6392E" style="animation-delay:3.01s"><title>2026-12-26: 13 commits</title></rect>
+    <rect class="bar-live" x="1115.2" y="229" width="8" height="65" fill="#E6392E" style="animation-delay:3.05s"><title>2026-12-27: 12 commits</title></rect>
+    <rect class="bar-live" x="1127.5" y="256" width="8" height="38" fill="#ECEAE4" style="animation-delay:3.08s"><title>2026-12-28: 4 commits</title></rect>
+    <rect class="bar-live" x="1139.7" y="248" width="8" height="46" fill="#ECEAE4" style="animation-delay:3.12s"><title>2026-12-29: 6 commits</title></rect>
+
+    <line x1="48" y1="294" x2="1152" y2="294" stroke="#ECEAE4" stroke-width="2"/>
+
+    <g class="playhead">
+      <line x1="0" y1="168" x2="0" y2="298" stroke="#E6392E" stroke-width="2.5"/>
+      <polygon points="-5,166 5,166 0,174" fill="#E6392E"/>
+    </g>
+
+    <g transform="translate(48, 322)" class="mono" font-size="10" font-weight="700" fill="#8C8982" letter-spacing="1">
+      <text x="0" y="0">2026-10-01</text>
+      <text x="552" y="0" text-anchor="middle">DAILY COMMIT INTENSITY  ·  RED = 10+ COMMITS</text>
+      <text x="1104" y="0" text-anchor="end">2026-12-29</text>
+    </g>
   </g>
 </svg>

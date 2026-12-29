@@ -85,10 +85,10 @@ I'm **Nishant Kumar** — a B.Tech CSE (AI/ML) student at Amity University Madhy
   <img src="assets/divider-light.svg" width="100%" alt="" />
 </p>
 
-## Halftone Output
+## Output Waveform
 
 <p align="center">
-  <img src="assets/contrib-radar-light.svg" width="100%" alt="Live GitHub contribution halftone dot matrix for GrowlingBear01" />
+  <img src="assets/contrib-radar-light.svg" width="100%" alt="Live 90-day GitHub output waveform and stats for GrowlingBear01" />
 </p>
 
 <sub>Auto-updated daily by <code>.github/workflows/update-profile.yml</code> — live contribution counts, streaks, and repo count directly from GitHub.</sub>
