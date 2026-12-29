@@ -1,132 +1,122 @@
-<div align="center">
+<p align="center">
   <a href="https://nishant-portfolio-indol.vercel.app/">
-    <img src="assets/epoch-banner.svg" alt="Nishant Kumar — AI/ML and software developer. TRAIN. BUILD. SHIP." width="100%">
+    <img alt="Nishant Kumar — GrowlingBear01 — AI Agents, MCP Servers, Desktop & Computer Vision" src="assets/hero-light.svg" width="100%" />
   </a>
-</div>
-
-<p align="center">
-  <img src="assets/typing.svg" alt="$ role: AI/ML Developer, Computer Vision Engineer, Full-Stack Developer, Data Science Enthusiast, Open to Opportunities">
 </p>
 
-## 01 / About me
+<p align="center">
+  <a href="https://nishant-portfolio-indol.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-D6281E?style=for-the-badge&logo=vercel&logoColor=F5F2EB" alt="Portfolio" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/nishant-singh-000065298/"><img src="https://img.shields.io/badge/LINKEDIN-0A0A0A?style=for-the-badge&logo=linkedin&logoColor=F5F2EB" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:Nishant.k.singh50@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0A0A0A?style=for-the-badge&logo=gmail&logoColor=D6281E" alt="Email" /></a>&nbsp;
+  <a href="https://nishant-portfolio-indol.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/RESUME-F5F2EB?style=for-the-badge&logo=readthedocs&logoColor=0A0A0A" alt="Resume" /></a>
+</p>
 
-I'm an AI/ML and software developer, and a B.Tech CSE (AI/ML) student at Amity University Madhya Pradesh, class of 2027. I turn ideas into working products — from computer vision systems for plant disease detection to full-stack web apps and voice assistants.
+<p align="center">
+  <img src="assets/divider-light.svg" width="100%" alt="" />
+</p>
 
-- **Now:** building **SahayakAI** — a Hindi + English voice-first assistant with a human approval gate before any submission.
-- **Exploring:** AI agents, backend engineering and model deployment.
+## About
+
+I'm **Nishant Kumar** — a B.Tech CSE (AI/ML) student at Amity University Madhya Pradesh (class of **2027**) building across **AI agents, remote MCP servers, real-time desktop tools, computer vision, and full-stack web**.
+
+- **Currently shipping:** **Kurocue** (Electron + AWS Lambda streaming assistant) and **Twiggy Genie** (commerce API + remote MCP server + web agent).
 - **Working rule:** report measured accuracy, name the limits, label the status.
-- **Open to:** AI/ML, data and software engineering internships and full-time roles.
-- **Reach me:** on [LinkedIn](https://www.linkedin.com/in/nishant-singh-000065298/) or at [Nishant.k.singh50@gmail.com](mailto:Nishant.k.singh50@gmail.com).
-
-## 02 / GitHub at a glance
+- **Open to:** AI/ML, backend, and full-stack software engineering internships and full-time roles.
 
 <p align="center">
-  <img src="assets/glance.svg" alt="GitHub at a glance: 22 public repositories, 3 flagship builds, core languages Python and C++, open to work" width="100%">
+  <img src="assets/divider-light.svg" width="100%" alt="" />
 </p>
 
-## 03 / Tech I work with
+## Selected Work
+
+<a href="https://github.com/GrowlingBear01/Kurocue">
+  <img src="assets/card-kurocue-light.svg" width="100%" alt="Kurocue — Real-time multimodal AI desktop assistant" />
+</a>
+
+**Kurocue** · `Live` — Electron + TypeScript desktop assistant backed by AWS Lambda `RESPONSE_STREAM`, WebSocket relay, Supabase PostgreSQL with RLS, and on-device ONNX `MiniLM-L6-v2` semantic routing for sub-400ms warm streaming.
+→ [Repository](https://github.com/GrowlingBear01/Kurocue) · [Live App](https://kurocue.growlingbear.workers.dev/)
+
+<br/>
+
+<a href="https://github.com/GrowlingBear01/Twiggy">
+  <img src="assets/card-twiggy-light.svg" width="100%" alt="Twiggy Genie — Commerce API, Remote MCP server and web agent" />
+</a>
+
+**Twiggy Genie** · `Live` — Food ordering built for AI assistants: a Python REST commerce API, a remote Streamable HTTP MCP server (`/mcp`), and **Twiggu**, a web agent using the same tools on Render + Neon Postgres.
+→ [Repository](https://github.com/GrowlingBear01/Twiggy) · [Live Demo](https://twiggy-vew4.onrender.com) · [OpenAPI Docs](https://twiggy-vew4.onrender.com/docs)
+
+<br/>
+
+<a href="https://github.com/GrowlingBear01/Matty_Studio">
+  <img src="assets/card-matty-light.svg" width="100%" alt="Matty Studio — Browser graphic editor and multi-slide .pptx studio" />
+</a>
+
+**Matty Studio** · `Live` — Full-stack browser design tool and multi-slide `.pptx` presentation editor built with React, Vite, Konva.js, Express, and MongoDB, with dark/light modes, undo/redo, and snap-to-center guidelines.
+→ [Repository](https://github.com/GrowlingBear01/Matty_Studio) · [Live Demo](https://matty-design-tool-eight.vercel.app)
+
+<br/>
+
+<a href="https://github.com/GrowlingBear01/SahayakAI">
+  <img src="assets/card-sahayak-light.svg" width="100%" alt="SahayakAI — Bilingual Hindi/English voice assistant with human approval gate" />
+</a>
+
+**SahayakAI** · `Prototype` — Bilingual (Hindi + English) voice-enabled web assistant for public-information discovery and guided form completion, enforcing an explicit human approval gate before submission.
+→ [Repository](https://github.com/GrowlingBear01/SahayakAI)
+
+<br/>
+
+<a href="https://github.com/GrowlingBear01/CropSafe_Advisor">
+  <img src="assets/card-cropsafe-light.svg" width="100%" alt="CropSafe Advisor — Multi-stage plant disease detection and LLM advisory" />
+</a>
+
+**CropSafe Advisor** · `Live Demo` — Multi-stage leaf detection (`YOLOv11n`), disease classification, robustness analysis on real-world vs. lab images, and an LLM-powered treatment & prevention advisory layer.
+→ [Repository](https://github.com/GrowlingBear01/CropSafe_Advisor) · [Hugging Face Demo](https://huggingface.co/spaces/GrowlingBear06/CropSafe-Advisor)
+
+### More Builds
+
+| Project | Stack | What it does |
+| --- | --- | --- |
+| [FitWave](https://github.com/GrowlingBear01/FitWave) | Flutter, Firebase, Firestore | Fitness challenge tracker with guided timers and camera-assisted workout monitoring |
+| [Satellite Change Detection](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) | Python, Earth Engine, CV | Deforestation and water-reserve change detection from satellite imagery |
+| [AndroidTvBrowser](https://github.com/GrowlingBear01/AndroidTvBrowser) | Kotlin | Lightweight TV-friendly web browser for Android TV |
+| [LiteTVBrowser](https://github.com/GrowlingBear01/LiteTVBrowser) | Kotlin | Minimalist low-overhead TV browser variant |
 
 <p align="center">
-  <img src="assets/tech-ticker.svg" alt="Python, PyTorch, TensorFlow, OpenCV, FastAPI, React, Node.js, MongoDB, Docker, Git, Flutter, Firebase" width="100%">
+  <img src="assets/divider-light.svg" width="100%" alt="" />
 </p>
 
-**Languages**
-<p align="center">
-  <img src="https://cdn.simpleicons.org/python/FFD43B" width="40" alt="Python" title="Python">&nbsp;
-  <img src="https://cdn.simpleicons.org/openjdk/9CA3AF" width="40" alt="Java" title="Java">&nbsp;
-  <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="40" alt="JavaScript" title="JavaScript">&nbsp;
-  <img src="https://cdn.simpleicons.org/c/A8B9CC" width="40" alt="C" title="C">&nbsp;
-  <img src="https://cdn.simpleicons.org/cplusplus/00599C/8CA0FF" width="40" alt="C++" title="C++">&nbsp;
-  <code>SQL</code>
-</p>
-
-**AI / Machine Learning**
-<p align="center">
-  <img src="https://cdn.simpleicons.org/pytorch/EE4C2C" width="40" alt="PyTorch" title="PyTorch">&nbsp;
-  <img src="https://cdn.simpleicons.org/tensorflow/FF6F00" width="40" alt="TensorFlow" title="TensorFlow">&nbsp;
-  <img src="https://cdn.simpleicons.org/opencv/1E88E5" width="40" alt="OpenCV" title="OpenCV">&nbsp;
-  <img src="https://cdn.simpleicons.org/keras/D00000/FF6B6B" width="40" alt="Keras" title="Keras">&nbsp;
-  <img src="https://cdn.simpleicons.org/scikitlearn/F7931E" width="40" alt="scikit-learn" title="scikit-learn">&nbsp;
-  <img src="https://cdn.simpleicons.org/numpy/4D77CF" width="40" alt="NumPy" title="NumPy">&nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/150458/E6EDF3" width="40" alt="Pandas" title="Pandas">&nbsp;
-  <code>YOLOv11n</code>&nbsp;<code>EfficientNet-B0</code>&nbsp;<code>Matplotlib</code>
-</p>
-
-**Backend & Data**
-<p align="center">
-  <img src="https://cdn.simpleicons.org/fastapi/009688" width="40" alt="FastAPI" title="FastAPI">&nbsp;
-  <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="40" alt="Node.js" title="Node.js">&nbsp;
-  <img src="https://cdn.simpleicons.org/express/9CA3AF" width="40" alt="Express" title="Express">&nbsp;
-  <img src="https://cdn.simpleicons.org/django/44B78B" width="40" alt="Django" title="Django">&nbsp;
-  <img src="https://cdn.simpleicons.org/springboot/6DB33F" width="40" alt="Spring Boot" title="Spring Boot">&nbsp;
-  <img src="https://cdn.simpleicons.org/mongodb/47A248" width="40" alt="MongoDB" title="MongoDB">&nbsp;
-  <img src="https://cdn.simpleicons.org/firebase/FFCA28" width="40" alt="Firebase" title="Firebase">&nbsp;
-  <code>REST APIs</code>&nbsp;<code>Server-Sent Events</code>
-</p>
-
-**Frontend & Mobile**
-<p align="center">
-  <img src="https://cdn.simpleicons.org/react/61DAFB" width="40" alt="React" title="React">&nbsp;
-  <img src="https://cdn.simpleicons.org/vite/FFD028" width="40" alt="Vite" title="Vite">&nbsp;
-  <img src="https://cdn.simpleicons.org/html5/E34F26" width="40" alt="HTML" title="HTML">&nbsp;
-  <img src="https://cdn.simpleicons.org/css" width="40" alt="CSS" title="CSS">&nbsp;
-  <img src="https://cdn.simpleicons.org/flutter/47C5FB" width="40" alt="Flutter" title="Flutter">&nbsp;
-  <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" width="40" alt="Android Studio" title="Android Studio">&nbsp;
-  <code>Konva.js</code>&nbsp;<code>Responsive UI</code>
-</p>
-
-**Tools & Platforms**
-<p align="center">
-  <img src="https://cdn.simpleicons.org/git/F05032" width="40" alt="Git" title="Git">&nbsp;
-  <img src="https://cdn.simpleicons.org/github/9CA3AF" width="40" alt="GitHub" title="GitHub">&nbsp;
-  <img src="https://cdn.simpleicons.org/docker/2496ED" width="40" alt="Docker" title="Docker">&nbsp;
-  <img src="https://cdn.simpleicons.org/postman/FF6C37" width="40" alt="Postman" title="Postman">&nbsp;
-  <img src="https://cdn.simpleicons.org/vercel/9CA3AF" width="40" alt="Vercel" title="Vercel">&nbsp;
-  <img src="https://cdn.simpleicons.org/huggingface/FFD21E" width="40" alt="Hugging Face" title="Hugging Face">&nbsp;
-  <img src="https://cdn.simpleicons.org/googleearthengine/4285F4" width="40" alt="Google Earth Engine" title="Google Earth Engine">&nbsp;
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="40" alt="Streamlit" title="Streamlit">
-</p>
-
-**Focus & Exploring**
-<p align="center">
-  <code>Computer vision</code>&nbsp;<code>Applied ML</code>&nbsp;<code>Full-stack web</code>&nbsp;<code>Voice interfaces</code>&nbsp;<code>Human-in-the-loop</code>&nbsp;<code>AI agents</code>&nbsp;<code>Backend engineering</code>&nbsp;<code>Model deployment</code>&nbsp;<code>LLM apps</code>
-</p>
-
-## 04 / Featured projects
+## Halftone Output
 
 <p align="center">
-  <a href="https://github.com/GrowlingBear01/CropSafe_Advisor"><img src="assets/project-cropsafe.svg" alt="CropSafe Advisor: prototype project card" width="100%"></a>
+  <img src="assets/contrib-radar-light.svg" width="100%" alt="Live GitHub contribution halftone dot matrix for GrowlingBear01" />
 </p>
+
+<sub>Auto-updated daily by <code>.github/workflows/update-profile.yml</code> — live contribution counts, streaks, and repo count directly from GitHub.</sub>
 
 <p align="center">
-  <a href="https://matty-design-tool-eight.vercel.app/"><img src="assets/project-matty.svg" alt="Matty Design Tool: live demo project card" width="100%"></a>
+  <img src="assets/divider-light.svg" width="100%" alt="" />
 </p>
+
+## Stack
 
 <p align="center">
-  <a href="https://github.com/GrowlingBear01/SahayakAI"><img src="assets/project-sahayak.svg" alt="SahayakAI: in progress project card" width="100%"></a>
+  <img src="assets/tech-marquee-light.svg" width="100%" alt="Tech stack kinetic wordband marquee" />
 </p>
 
-**More projects:** [FitWave](https://github.com/GrowlingBear01/FitWave) · [Change Detection](https://github.com/GrowlingBear01/GrowlingBear01-Change-Detection-for-Deforestation-and-Water-Reserves-from-Satellite-Image) · [Emotion Detection from Text](https://github.com/GrowlingBear01/Emotion_Detection_from_Text) · [Customer Segmentation](https://github.com/GrowlingBear01/Customer-Segmentation) · [Handwritten Digit Clustering](https://github.com/GrowlingBear01/Handwritten-Digit-Clustering-DBSCAN-PCA-)
-
-## 05 / How I build
+- **Languages:** `TypeScript` `Python` `JavaScript` `C++` `C` `Java` `Kotlin` `SQL`
+- **AI / Agents / CV:** `Remote MCP` `ONNX Runtime` `PyTorch` `YOLOv11n` `EfficientNet-B0` `OpenCV` `TensorFlow` `scikit-learn` `Hugging Face`
+- **Backend & Cloud:** `AWS Lambda` `Cloudflare Workers` `Supabase (PostgreSQL + RLS)` `Neon` `FastAPI` `Node.js` `Express` `MongoDB` `Firebase` `Render`
+- **Frontend & Desktop:** `Electron` `React` `Vite` `Konva.js` `Flutter` `HTML/CSS` `Docker` `Git`
 
 <p align="center">
-  <img src="assets/pipeline.svg" alt="Animated build pipeline: data preparation, model training, evaluation and ship" width="100%">
+  <img src="assets/divider-light.svg" width="100%" alt="" />
 </p>
 
-I start with the data, train and test the model, measure the result and ship it behind a usable interface. Each step gets a clear status: prototype, live demo or in progress.
+## Experience & Education
 
-<p align="center">
-  <img src="assets/pipeline-software.svg" alt="Animated software pipeline: scope and design, implement, integrate and ship" width="100%">
-</p>
-
-For software work I scope the feature, build the API and UI, test the flows and ship behind a clean interface. Same rule: report what works, name the limits, label the status.
-
-## 06 / Experience & education
-
-<p align="center">
-  <img src="assets/experience.svg" alt="Experience and education: AI-ML Intern at GlobalNext Consulting India (Aug-Sept 2025), AI-ML Virtual Intern at AICTE, and B.Tech CSE (AI/ML) at Amity University Madhya Pradesh, class of 2027, CGPA 7.56 out of 10" width="100%">
-</p>
+- **AI-ML Intern** · GlobalNext Consulting India *(Aug – Sept 2025)*
+- **AI-ML Virtual Intern** · AICTE
+- **B.Tech CSE (AI/ML)** · Amity University Madhya Pradesh *(Class of 2027 · CGPA 7.56 / 10)*
 
 <details>
 <summary><b>Certifications</b></summary>
@@ -139,11 +129,14 @@ For software work I scope the feature, build the API and UI, test the flows and 
 
 </details>
 
-## 07 / Connect
+<p align="center">
+  <img src="assets/divider-light.svg" width="100%" alt="" />
+</p>
 
 <p align="center">
-  <a href="https://nishant-portfolio-indol.vercel.app/"><img src="assets/btn-portfolio.svg" width="190" height="52" alt="Portfolio"></a>&nbsp;
-  <a href="https://www.linkedin.com/in/nishant-singh-000065298/"><img src="assets/btn-linkedin.svg" width="190" height="52" alt="LinkedIn"></a>&nbsp;
-  <a href="mailto:Nishant.k.singh50@gmail.com"><img src="assets/btn-email.svg" width="190" height="52" alt="Email"></a>&nbsp;
-  <a href="https://nishant-portfolio-indol.vercel.app/resume.pdf"><img src="assets/btn-resume.svg" width="190" height="52" alt="Resume"></a>
+  <strong>Let's build something worth shipping.</strong><br/>
+  <a href="https://nishant-portfolio-indol.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/nishant-singh-000065298/">LinkedIn</a> ·
+  <a href="mailto:Nishant.k.singh50@gmail.com">Nishant.k.singh50@gmail.com</a> ·
+  <a href="https://nishant-portfolio-indol.vercel.app/resume.pdf">Resume</a>
 </p>

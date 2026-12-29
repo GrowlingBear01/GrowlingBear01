@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-label="Matty Studio — LIVE — Browser graphic editor &amp; multi-slide .pptx presentation studio.">
+  <defs>
+    <pattern id="card-matty-light-ht" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="6" cy="6" r="1.15" fill="#0A0A0A" fill-opacity="0.1"/>
+    </pattern>
+    <clipPath id="card-matty-light-c">
+      <rect width="1200" height="248"/>
+    </clipPath>
+    <style>
+      .disp { font-family: "Arial Black", "Impact", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .spin { transform-origin: center; animation: spin 16s linear infinite; }
+      .spin-r { transform-origin: center; animation: spinR 22s linear infinite; }
+      .drift { animation: driftX 7s ease-in-out infinite; }
+      .pulse { animation: pulse 2s ease-in-out infinite; }
+      .slide { animation: slideX 3.4s ease-in-out infinite; }
+      .slide2 { animation: slideY 3.6s ease-in-out infinite; }
+      .dash { stroke-dasharray: 7 6; animation: dashMove 1.8s linear infinite; }
+      .eq1 { transform-origin: bottom; animation: eq 1.1s ease-in-out infinite; }
+      .eq2 { transform-origin: bottom; animation: eq 1.1s ease-in-out 0.15s infinite; }
+      .eq3 { transform-origin: bottom; animation: eq 1.1s ease-in-out 0.3s infinite; }
+      .eq4 { transform-origin: bottom; animation: eq 1.1s ease-in-out 0.45s infinite; }
+      .eq5 { transform-origin: bottom; animation: eq 1.1s ease-in-out 0.6s infinite; }
+      .eq6 { transform-origin: bottom; animation: eq 1.1s ease-in-out 0.75s infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinR { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes driftX { 0%, 100% { transform: translateX(0px); } 50% { transform: translateX(18px); } }
+      @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.28; } }
+      @keyframes slideX { 0%, 100% { transform: translateX(-18px); } 50% { transform: translateX(18px); } }
+      @keyframes slideY { 0%, 100% { transform: translateY(-28px); } 50% { transform: translateY(28px); } }
+      @keyframes dashMove { to { stroke-dashoffset: -26; } }
+      @keyframes eq { 0%, 100% { transform: scaleY(0.28); } 50% { transform: scaleY(1); } }
+      @media (prefers-reduced-motion: reduce) {
+        .spin, .spin-r, .drift, .pulse, .slide, .slide2, .dash, .eq1, .eq2, .eq3, .eq4, .eq5, .eq6 { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card-matty-light-c)">
+    <rect width="1200" height="248" fill="#F5F2EB"/>
+    <!-- Right graphic art panel -->
+    <rect x="816" y="0" width="384" height="248" fill="#ECE8DE"/>
+    <rect x="816" y="0" width="384" height="248" fill="url(#card-matty-light-ht)"/>
+    <line x1="816" y1="0" x2="816" y2="248" stroke="#D1CCC0" stroke-width="1.5"/>
+
+    <!-- Giant drifting ghosted issue number -->
+    <text class="disp drift" x="560" y="218" font-size="220" font-weight="900" fill="#0A0A0A" fill-opacity="0.065" letter-spacing="-10">03</text>
+
+    <!-- Editorial top/bottom hairlines & registration marks -->
+    <line x1="0" y1="1" x2="1200" y2="1" stroke="#D1CCC0" stroke-width="1.5"/>
+    <line x1="0" y1="247" x2="1200" y2="247" stroke="#D1CCC0" stroke-width="1.5"/>
+    <rect x="0" y="0" width="6" height="248" fill="#D6281E"/>
+
+    <!-- Left poster typography -->
+    <g transform="translate(46, 36)">
+      <text x="0" y="13" class="mono" font-size="11" font-weight="800" fill="#D6281E" letter-spacing="2">NO. 03</text>
+      <rect x="66" y="-1" width="55" height="20" fill="#D6281E" stroke="#D6281E" stroke-width="1.4"/>
+      <text x="93.5" y="12.5" text-anchor="middle" class="mono" font-size="10" font-weight="800" fill="#F5F2EB" letter-spacing="1.2">LIVE</text>
+
+      <text x="-2" y="88" class="disp" font-size="56" font-weight="900" fill="#0A0A0A" letter-spacing="-2">MATTY STUDIO</text>
+      <text x="0" y="124" class="sans" font-size="15.5" font-weight="500" fill="#66625B">Browser graphic editor &amp; multi-slide .pptx presentation studio.</text>
+
+      <line x1="0" y1="150" x2="710" y2="150" stroke="#D1CCC0" stroke-width="1"/>
+      <text x="0" y="176" class="mono" font-size="11.5" font-weight="700" fill="#0A0A0A" letter-spacing="0.9">REACT  /  VITE  /  KONVA.JS  /  EXPRESS  /  MONGODB</text>
+      <circle class="pulse" cx="702" cy="172" r="4" fill="#D6281E"/>
+    </g>
+
+    <!-- Right kinetic poster artwork -->
+    <g transform="translate(1008, 124)">
+      
+      <rect x="-86" y="-66" width="172" height="132" fill="none" stroke="#0A0A0A" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <g class="slide">
+        <rect x="-56" y="-44" width="94" height="58" fill="#D6281E"/>
+        <rect x="-46" y="-34" width="44" height="6" fill="#F5F2EB"/>
+      </g>
+      <g class="slide" style="animation-direction:reverse;">
+        <rect x="-30" y="-12" width="94" height="58" fill="none" stroke="#0A0A0A" stroke-width="2.5"/>
+        <circle cx="-30" cy="-12" r="4.5" fill="#D6281E"/>
+        <circle cx="64" cy="-12" r="4.5" fill="#D6281E"/>
+        <circle cx="-30" cy="46" r="4.5" fill="#D6281E"/>
+        <circle cx="64" cy="46" r="4.5" fill="#D6281E"/>
+      </g>
+      <text y="92" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#66625B" letter-spacing="1.6">CANVAS · .PPTX</text>
+    
+    </g>
+  </g>
+</svg>

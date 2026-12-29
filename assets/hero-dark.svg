@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" width="1200" height="390" role="img" aria-label="Nishant Kumar — GrowlingBear01 — Graphic Poster">
+  <defs>
+    <pattern id="halftone-d" width="14" height="14" patternUnits="userSpaceOnUse">
+      <circle cx="7" cy="7" r="1.4" fill="#ECEAE4" fill-opacity="0.11"/>
+    </pattern>
+    <pattern id="stripes-d" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#E6392E" stroke-width="2.2" stroke-opacity="0.28"/>
+    </pattern>
+    <clipPath id="hero-clip-d">
+      <rect x="0" y="0" width="1200" height="390"/>
+    </clipPath>
+    <style>
+      .disp { font-family: "Arial Black", "Impact", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .spin-star { transform-origin: 1030px 158px; animation: spin 20s linear infinite; }
+      .spin-ring { transform-origin: 1030px 158px; animation: spinRev 28s linear infinite; }
+      .marq-top { animation: marqL 24s linear infinite; }
+      .marq-bot { animation: marqR 28s linear infinite; }
+      .rise-1 { animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; }
+      .rise-2 { animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both; }
+      .pulse-red { animation: pulseR 2.2s ease-in-out infinite; }
+      .float-badge { animation: floatY 4.5s ease-in-out infinite; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes marqL { from { transform: translateX(0px); } to { transform: translateX(-640px); } }
+      @keyframes marqR { from { transform: translateX(-640px); } to { transform: translateX(0px); } }
+      @keyframes rise { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+      @keyframes pulseR { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.75); opacity: 0.45; } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      @media (prefers-reduced-motion: reduce) {
+        .spin-star, .spin-ring, .marq-top, .marq-bot, .rise-1, .rise-2, .pulse-red, .float-badge { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#hero-clip-d)">
+    <!-- Deep matte ink canvas -->
+    <rect width="1200" height="390" fill="#0A0A0A"/>
+    <!-- Halftone corner wash -->
+    <rect x="640" y="0" width="560" height="350" fill="url(#halftone-d)"/>
+    <!-- Diagonal crimson stripe block behind poster mark -->
+    <rect x="900" y="42" width="248" height="232" fill="url(#stripes-d)"/>
+
+    <!-- Giant ghost background outline type -->
+    <text x="-14" y="250" class="disp" font-size="188" font-weight="900" fill="none" stroke="#ECEAE4" stroke-opacity="0.045" stroke-width="2" letter-spacing="4">GROWLING</text>
+
+    <!-- Editorial registration marks -->
+    <g stroke="#ECEAE4" stroke-opacity="0.45" stroke-width="1.2">
+      <line x1="28" y1="54" x2="44" y2="54"/><line x1="36" y1="46" x2="36" y2="62"/>
+      <line x1="1156" y1="54" x2="1172" y2="54"/><line x1="1164" y1="46" x2="1164" y2="62"/>
+      <line x1="28" y1="322" x2="44" y2="322"/><line x1="36" y1="314" x2="36" y2="330"/>
+      <line x1="1156" y1="322" x2="1172" y2="322"/><line x1="1164" y1="314" x2="1164" y2="330"/>
+    </g>
+
+    <!-- Top crimson poster ticker bar -->
+    <rect x="0" y="0" width="1200" height="32" fill="#E6392E"/>
+    <g class="marq-top mono" font-size="11.5" font-weight="800" fill="#0A0A0A" letter-spacing="2">
+      <text x="0" y="20">ISSUE 026  ★  NISHANT KUMAR  ★  AI AGENTS  ★  MCP SERVERS  ★  DESKTOP TOOLS  ★  COMPUTER VISION  ★  ISSUE 026  ★  NISHANT KUMAR  ★  AI AGENTS  ★  MCP SERVERS  ★  DESKTOP TOOLS  ★  COMPUTER VISION  ★  </text>
+    </g>
+
+    <!-- Main colossal poster display type -->
+    <g transform="translate(58, 152)">
+      <text class="mono" x="2" y="-34" font-size="11.5" font-weight="700" fill="#E6392E" letter-spacing="2.4">GROWLINGBEAR01 — VOL. 2026</text>
+      <text class="disp rise-1" x="0" y="42" font-size="86" font-weight="900" fill="#ECEAE4" letter-spacing="-3">NISHANT</text>
+      <text class="disp rise-2" x="0" y="114" font-size="86" font-weight="900" fill="none" stroke="#ECEAE4" stroke-width="2.4" letter-spacing="-3">KUMAR<tspan fill="#E6392E" stroke="none">.</tspan></text>
+    </g>
+
+    <!-- Subline & live status pill (flat graphic strip) -->
+    <g transform="translate(60, 292)">
+      <line x1="0" y1="-10" x2="640" y2="-10" stroke="#262422" stroke-width="1.2"/>
+      <circle class="pulse-red" cx="6" cy="10" r="5" fill="#E6392E" style="transform-origin:6px 10px;"/>
+      <text x="20" y="14" class="mono" font-size="12" font-weight="700" fill="#ECEAE4" letter-spacing="1">OPEN TO INTERNSHIPS &amp; FULL-TIME</text>
+      <text x="310" y="14" class="mono" font-size="12" fill="#8C8982" letter-spacing="0.8">/ B.TECH CSE (AI/ML) ’27</text>
+    </g>
+
+    <!-- Rotating Graphic Starburst Stamp Emblem -->
+    <g class="float-badge">
+      <g class="spin-ring">
+        <circle cx="1030" cy="158" r="102" fill="none" stroke="#ECEAE4" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 6"/>
+        <circle cx="1030" cy="158" r="88" fill="none" stroke="#E6392E" stroke-width="1.8"/>
+      </g>
+      <g class="spin-star" transform="translate(1030, 158)">
+        <!-- 12-point poster starburst -->
+        <polygon points="0,-70 12,-34 49,-49 34,-12 70,0 34,12 49,49 12,34 0,70 -12,34 -49,49 -34,12 -70,0 -34,-12 -49,-49 -12,-34" fill="#E6392E"/>
+      </g>
+      <circle cx="1030" cy="158" r="38" fill="#0A0A0A" stroke="#ECEAE4" stroke-width="2"/>
+      <text x="1030" y="155" text-anchor="middle" class="disp" font-size="15" font-weight="900" fill="#ECEAE4" letter-spacing="1">GB</text>
+      <text x="1030" y="172" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#E6392E" letter-spacing="1.5">001</text>
+    </g>
+
+    <!-- Bottom scrolling bone-ink marquee -->
+    <rect x="0" y="348" width="1200" height="42" fill="#ECEAE4"/>
+    <g class="marq-bot disp" font-size="18" font-weight="900" fill="#0A0A0A" letter-spacing="2">
+      <text x="0" y="376">AI SYSTEMS  /  REAL-TIME DESKTOP  /  REMOTE MCP  /  COMPUTER VISION  /  FULL-STACK  /  AI SYSTEMS  /  REAL-TIME DESKTOP  /  REMOTE MCP  /  COMPUTER VISION  /  FULL-STACK  /  </text>
+    </g>
+  </g>
+</svg>
