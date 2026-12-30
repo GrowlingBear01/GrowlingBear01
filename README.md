@@ -61,7 +61,7 @@ I'm **Nishant Kumar** — a B.Tech CSE (AI/ML) student at Amity University Madhy
 </a>
 
 **SahayakAI** · `Prototype` — Bilingual (Hindi + English) voice-enabled web assistant for public-information discovery and guided form completion, enforcing an explicit human approval gate before submission.
-→ [Repository](https://github.com/GrowlingBear01/SahayakAI)
+→ [Repository](https://github.com/GrowlingBear01/SahayakAI)  [Live Demo](https://sahayakai-frontend-ev6v.onrender.com)
 
 <br/>
 
